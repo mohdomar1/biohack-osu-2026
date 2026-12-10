@@ -1,39 +1,50 @@
+
 import Demo from '../components/Demo'
 
-# Every year, 3,500 kidneys are discarded while 5,000 patients die waiting.
+# Improving kidney allocation in India through intelligent matching.
 
-**Match** is an ML-powered kidney allocation system that treats organ quality as a spectrum — not a binary accept/reject decision. By matching marginal organs to suitable recipients, we can save hundreds of additional lives per year.
+**Match India** is an educational adaptation of the original Match kidney allocation research prototype. It explores how risk-aware organ matching could improve kidney utilisation while respecting India's transplantation framework and patient safety requirements.
 
 <div style={{
   display: 'grid',
-  gridTemplateColumns: 'repeat(3, 1fr)',
+  gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
   gap: '1rem',
   margin: '2rem 0',
   textAlign: 'center'
 }}>
   <div style={{ padding: '1.5rem', background: 'var(--medical-blue-light, #dbeafe)', borderRadius: '8px' }}>
-    <div style={{ fontSize: '2rem', fontWeight: 700, color: 'var(--medical-blue, #2563eb)' }}>22%</div>
-    <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Current kidney discard rate</div>
+    <div style={{ fontSize: '2rem', fontWeight: 700, color: 'var(--medical-blue, #2563eb)' }}>20,138</div>
+    <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Organ transplants in 2025</div>
   </div>
   <div style={{ padding: '1.5rem', background: 'var(--medical-blue-light, #dbeafe)', borderRadius: '8px' }}>
-    <div style={{ fontSize: '2rem', fontWeight: 700, color: 'var(--medical-blue, #2563eb)' }}>90K+</div>
-    <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Patients on waitlist</div>
+    <div style={{ fontSize: '2rem', fontWeight: 700, color: 'var(--medical-blue, #2563eb)' }}>89,839</div>
+    <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Major-organ waiting list</div>
   </div>
   <div style={{ padding: '1.5rem', background: 'var(--medical-blue-light, #dbeafe)', borderRadius: '8px' }}>
-    <div style={{ fontSize: '2rem', fontWeight: 700, color: 'var(--medical-blue, #2563eb)' }}>5K+</div>
-    <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Deaths per year while waiting</div>
+    <div style={{ fontSize: '2rem', fontWeight: 700, color: 'var(--medical-blue, #2563eb)' }}>3,526</div>
+    <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Deceased donor organ transplants in 2025</div>
   </div>
 </div>
 
-> **Research prototype** — Simulation with synthetic data. Not for clinical use.
+**Data sources:** Ministry of Health and Family Welfare (MoHFW) and National Organ and Tissue Transplant Organization (NOTTO).
+
+- [NOTTO Annual Report 2025-26 release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293718) — published 3 August 2026.
+- [Update on Organ Transplantation](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237410) — published 10 March 2026; waiting-list data as of 3 March 2026.
+
+These figures cover organ transplantation across India, not kidneys alone. Registry reporting is incomplete, and published figures may be revised.
+
+> **Research prototype** — Educational simulation using synthetic data. Not approved for clinical use or real-world organ allocation in India.
 
 ---
 
 ## Our Presentation
 
+The original project's presentation is retained for reference and attribution. It describes the original US-oriented research context.
+
 <div className="slides-container">
   <iframe
     src="https://docs.google.com/presentation/d/1iYLOdcAN7-DxYQ_y4_bbKgqq-WLMUnp_X0-4rZTIvPY/embed?start=false&loop=false&delayms=3000"
+    title="Original Match research presentation"
     allowFullScreen
   />
 </div>
@@ -42,7 +53,11 @@ import Demo from '../components/Demo'
 
 ## Live Demo
 
-Compare traditional kidney allocation against Match's ML-powered approach on 100 synthetic donors.
+Compare two illustrative kidney allocation approaches using 100 synthetic donors.
+
+This demonstration preserves the original project's synthetic dataset generation, allocation logic and illustrative comparison values.
+
+The displayed percentages, KDPI values and quality scores are not verified Indian clinical statistics. The current simulation uses randomised heuristics rather than a clinically validated ML model or an officially approved Indian allocation policy.
 
 <Demo />
 
@@ -52,16 +67,22 @@ Compare traditional kidney allocation against Match's ML-powered approach on 100
 
 | Step | Traditional System | Match System |
 |------|-------------------|--------------|
-| **Scoring** | Binary KDPI cutoff (accept/reject) | Continuous ML quality spectrum (0-100) |
-| **Matching** | Sequential offers (2-4 hours per organ) | Parallel matching (30-60 min) |
-| **Marginal organs** | 22% discard rate due to center risk aversion | 8% discard rate — suitable recipients found |
+| **Scoring** | Eligibility and allocation priorities under applicable Indian policies | Proposed experimental continuous quality scoring (0-100) |
+| **Matching** | Policy-governed allocation through authorised transplant networks | Proposed risk-aware matching subject to policy constraints |
+| **Marginal organs** | Clinical assessment and transplant-team acceptance | Research into potential utilisation improvements |
+
+The Match approach remains experimental. Its effectiveness, fairness and clinical safety have not been validated using Indian patient data.
 
 ---
 
 ## Quick Links
 
-- [**The Problem**](/docs/problem) — Why 22% of donated kidneys are wasted
+- [**The Problem**](/docs/problem) — Kidney transplantation challenges
 - [**How It Works**](/docs/how-it-works) — Architecture, ML models, and allocation flow
-- [**Results**](/docs/results) — Simulation outcomes and projected impact
+- [**Results**](/docs/results) — Experimental simulation outcomes
 - [**Ethics & Safety**](/docs/ethics) — Fairness, transparency, and human oversight
 - [**Project**](/docs/project) — Tech stack, setup, and usage
+
+---
+
+**Original project attribution:** Indian adaptation of [BioHack OSU 2026 — Match](https://github.com/KULDUDECS50/biohack-osu-2026). Credit belongs to the original project creators and contributors.

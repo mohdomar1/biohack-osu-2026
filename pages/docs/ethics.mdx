@@ -3,58 +3,217 @@ import { Callout } from 'nextra/components'
 # Ethics & Safety
 
 <Callout type="warning">
-This system is decision support, not automation. No organ is allocated without a human clinician approving the decision.
+Match India is an educational research prototype using synthetic data. It is not an approved clinical decision-support or organ allocation system. Actual transplantation decisions must follow applicable Indian laws, allocation policies and authorised clinical assessment.
 </Callout>
 
 ## What the system does NOT do
 
-- Does not remove or override any existing OPTN priority rules
-- Does not automatically allocate organs without human approval
-- Does not use race, income, insurance, or disability as model features
-- Does not penalize clinicians for overriding recommendations
-- Does not lower acceptance standards — it matches more intelligently
+- Does not authorise real-world organ allocation.
+- Does not replace applicable NOTTO or state-level allocation policies.
+- Does not replace clinical donor and recipient assessment.
+- Does not establish that experimental predictions are clinically reliable.
+- Does not justify lowering organ acceptance standards.
+- Does not claim regulatory approval or clinical validation.
+- Does not use verified Indian patient-level clinical datasets.
+- Does not connect to live transplant registries or hospital databases.
 
 ## Fairness protections
 
 ### Priority rules are preserved
 
-Medical urgency, pediatric priority, waiting time, and geographic tiers remain as hard constraints. The system reorders recipients **only within** priority tiers, never across them.
+The proposed Indian research framework must preserve mandatory allocation requirements.
+
+Relevant considerations include:
+
+- Approved medical urgency provisions
+- Applicable paediatric priorities
+- Waiting-list seniority
+- Jurisdiction-specific allocation scoring
+- Multi-organ transplantation provisions
+- Applicable geographic allocation requirements
+- Clinical eligibility and compatibility
+
+Experimental optimization must not override mandatory allocation rules.
+
+The original Python simulator has not yet been validated against the complete Indian allocation framework.
 
 ### No demographic discrimination
 
-Protected attributes (race, ethnicity, socioeconomic status) are **excluded** from the model. Allocation outcomes are monitored by demographic group to detect indirect bias from correlated features.
+The proposed research framework should evaluate potential direct and indirect discrimination involving:
 
-If disparities emerge, the algorithm includes corrective weighting mechanisms.
+- Gender
+- Caste and ethnicity
+- Religion
+- Socioeconomic status
+- Disability
+- Geographic location
+- Access to healthcare services
+
+Protected or sensitive characteristics must not be used to introduce arbitrary allocation preferences.
+
+Clinical characteristics may be considered only when medically justified and permitted by applicable policies.
+
+Excluding sensitive characteristics from a model does not automatically eliminate indirect discrimination.
+
+Fairness monitoring, subgroup evaluation and independent review are necessary before considering clinical applications.
 
 ### Position change limits
 
-No recipient can drop more than 10 positions due to utility-based reordering. This prevents extreme deprioritization of any candidate.
+The original project's documentation describes a maximum ten-position change during experimental recipient reordering.
+
+This is an original research design choice, not an official Indian allocation rule.
+
+Match India does not assume that any fixed numerical reordering limit establishes fairness or regulatory compliance.
+
+Any proposed ranking changes must preserve mandatory priorities and undergo independent evaluation.
 
 ## Transparency
 
-Every allocation decision is fully auditable:
+The proposed Indian research architecture should maintain transparent and auditable records of:
 
-- Original match list and priority scores
-- ML-generated viability scores and feature importance
-- Reordering rationale for each recipient
-- Final allocation outcome and clinician response
+- Applicable allocation jurisdiction
+- Policy source, version and effective date
+- Candidate eligibility and compatibility
+- Original policy-based recipient order
+- Experimental viability and utility scores
+- Model assumptions and limitations
+- Reasons for any proposed ranking changes
+- Clinical acceptance or refusal
+- Final authorised allocation rationale
 
-Clinicians can always see **why** the system made a recommendation, not just what it recommended.
+Experimental results must clearly distinguish between observed data, synthetic data, assumptions and model predictions.
+
+The original prototype does not currently provide a verified, production-grade clinical audit system.
 
 ## Human oversight
 
-- Transplant coordinators review all organ offers with full clinical context
-- Surgeons can override algorithmic recommendations with documented justification
-- Overrides are logged for outcome analysis but never penalized
-- If the system is unavailable, allocation reverts to standard protocols
+Actual transplantation decisions remain the responsibility of authorised allocation authorities and qualified transplantation professionals.
+
+A future clinically validated system would require:
+
+- Review of organ offers by authorised transplant coordinators.
+- Independent clinical evaluation by qualified transplant professionals.
+- Clear procedures for reviewing experimental recommendations.
+- Documentation of decisions and relevant clinical reasoning.
+- Appropriate escalation of safety or compatibility concerns.
+- Continued use of authorised allocation procedures if experimental systems are unavailable.
+
+The current research prototype must not be used to make real-world transplantation decisions.
+
+## Indian Regulatory Framework
+
+Kidney transplantation in India is governed by applicable legislation, rules and allocation policies.
+
+| Framework | Year | Relevance |
+|-----------|------|-----------|
+| Transplantation of Human Organs Act | 1994 | Legal framework for organ transplantation |
+| Transplantation of Human Organs Amendment Act | 2011 | Amendment of the transplantation framework, including tissues |
+| Transplantation of Human Organs and Tissues Rules | 2014 | Procedural and regulatory requirements |
+| NOTTO allocation guidelines | Applicable version | Published deceased donor organ allocation provisions |
+| State-level allocation policies | Applicable version | Jurisdiction-specific allocation requirements |
+| ICMR AI ethical guidelines | 2023 | Ethical considerations for healthcare AI research |
+| Digital Personal Data Protection Act | 2023 | Personal data protection framework |
+| Digital Personal Data Protection Rules | 2025 | Rules supporting the personal data protection framework |
+
+THOTA regulates transplantation activities and prohibits commercial dealings in human organs.
+
+The applicable legislation, amendments, notifications, rules and jurisdiction-specific allocation policies must be reviewed before any real-world implementation.
+
+Data protection requirements must be assessed according to their applicable commencement dates and the nature of the proposed processing.
+
+This documentation does not constitute a legal compliance certification.
+
+## Patient Privacy and Data Protection
+
+The original Live Demo and Python research pipeline use synthetic donor and recipient information.
+
+The public website is not designed to collect real patient clinical records.
+
+Users must not submit:
+
+- Aadhaar numbers
+- Hospital registration numbers
+- Patient names
+- Identifiable medical records
+- Personal contact details associated with patients
+- Confidential transplant registry information
+
+Any future clinical data integration would require appropriate legal authority, institutional approval, ethical review and applicable data protection safeguards.
+
+Proposed safeguards include:
+
+- Data minimisation
+- Appropriate consent or other lawful processing grounds
+- Access control
+- Encryption
+- Secure data storage
+- De-identification where appropriate
+- Data retention controls
+- Security monitoring
+- Incident response procedures
+
+These safeguards are proposed requirements and are not claims of an implemented clinical security infrastructure.
+
+## Responsible AI
+
+Match India acknowledges the ethical considerations described in ICMR's 2023 guidelines for AI in biomedical research and healthcare.
+
+Responsible research should address:
+
+- Patient safety and well-being
+- Fairness and non-discrimination
+- Transparency and explainability
+- Privacy and confidentiality
+- Accountability
+- Human oversight
+- Scientific validity
+- Model uncertainty
+- Independent evaluation
+
+Synthetic-data performance alone cannot establish clinical reliability.
+
+Model predictions must not be presented as guaranteed patient outcomes.
+
+The proposed system requires external validation using appropriate Indian clinical datasets before any consideration of clinical deployment.
 
 ## Limitations we acknowledge
 
-- ML models trained on historical data may encode past biases
-- Synthetic data cannot fully replicate real-world complexity
-- Model predictions have uncertainty — confidence intervals are always shown
-- Algorithmic fairness is an ongoing process, not a solved problem
+- Synthetic datasets cannot fully reproduce Indian clinical populations.
+- The original simulation contains US-origin research variables.
+- Indian national healthcare statistics are not individual patient records.
+- State-specific allocation requirements may differ.
+- The original model has not been clinically validated for India.
+- Prediction probabilities may be poorly calibrated.
+- Confidence intervals and uncertainty estimates require technical verification.
+- Fairness safeguards require implementation and independent testing.
+- Clinical audit infrastructure is not currently implemented.
+- The original Live Demo is independent of the Python trained model.
+- Experimental outcomes do not demonstrate real-world clinical effectiveness.
 
 ## Medical Disclaimer
 
-This is a research simulation tool using synthetic data. It is **not** intended for clinical decision-making. Real kidney allocation is governed by OPTN/UNOS and involves complex medical, ethical, and regulatory considerations beyond the scope of this prototype.
+Match India is an educational research prototype adapted from the original BioHack OSU 2026 project.
+
+It is **not intended for clinical decision-making, organ acceptance, organ rejection, transplant eligibility determination or real-world recipient prioritisation.**
+
+The original Live Demo, illustrative numerical examples and synthetic simulation outcomes do not represent validated Indian clinical results.
+
+Actual kidney transplantation must follow applicable Indian laws, allocation policies and authorised clinical assessment.
+
+## Official references
+
+1. [NOTTO - National Organ and Tissue Transplant Organisation](https://notto.mohfw.gov.in/). Official transplantation resources, legislation and policy information.
+
+2. [India Code](https://www.indiacode.nic.in/). Official legislation repository for the Transplantation of Human Organs and Tissues Act and the Digital Personal Data Protection Act.
+
+3. [NOTTO - Published Kidney Allocation Guidelines](https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf).
+
+4. [ICMR - Ethical Guidelines for Application of Artificial Intelligence in Biomedical Research and Healthcare, 2023](https://www.icmr.gov.in/ethical-guidelines-for-application-of-artificial-intelligence-in-biomedical-research-and-healthcare).
+
+5. [MeitY - Acts and Policies](https://www.meity.gov.in/documents/act-and-policies). Digital Personal Data Protection Act, Rules and related notifications.
+
+6. [Original BioHack OSU 2026 project](https://github.com/KULDUDECS50/biohack-osu-2026).
+
+---
+
+**Research disclaimer:** No government endorsement, regulatory approval, legal compliance certification or clinical effectiveness is claimed for Match India.

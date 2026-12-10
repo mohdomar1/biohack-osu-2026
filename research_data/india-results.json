@@ -1,0 +1,4592 @@
+{
+  "export_version": "0.1.0",
+  "dataset_type": "fully_synthetic",
+  "research_only": true,
+  "clinical_use_allowed": false,
+  "operational_allocation_enabled": false,
+  "clinical_validation_completed": false,
+  "official_policy_ranking": false,
+  "policy_reference_id": "notto_reference_research_v1",
+  "policy_fingerprint": "3edbea992b0f159e824ed307820dd10a23fa2d6e9febbb4257e41c8a8bb818ee",
+  "strategy_names": {
+    "waiting_time": "Waiting time",
+    "dialysis_time": "Dialysis time",
+    "identical_abo_first": "Identical ABO first"
+  },
+  "total_simulations": 30,
+  "total_pair_evaluations": 7896000,
+  "scenarios": [
+    {
+      "id": "evaluation_100x200",
+      "donor_units": 100,
+      "recipients": 200,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "simulation_count": 9,
+      "source_sha256": "bab6f9e9cf6a6b15911dd1b7764de3816e078e41a111c5c4be569eb057aac5a6",
+      "evaluation_version": "0.1.0",
+      "runs": [
+        {
+          "seed": 42,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 170,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.82,
+                "identical_abo_pct": 90.0,
+                "same_region_assignments": 24,
+                "paediatric_assignments": 14,
+                "average_waiting_months": 80.56,
+                "average_dialysis_months": 59.65
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 53,
+                  "active_recipients": 44,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 68.18
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 40,
+                  "active_recipients": 32,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 56.25
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 49,
+                  "active_recipients": 45,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 16,
+                  "assignment_rate_pct": 64.44
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 58,
+                  "active_recipients": 49,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 26,
+                  "assignment_rate_pct": 46.94
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 40,
+                  "active_recipients": 32,
+                  "assigned_recipients": 14,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 43.75
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 160,
+                  "active_recipients": 138,
+                  "assigned_recipients": 86,
+                  "unassigned_active_recipients": 52,
+                  "assignment_rate_pct": 62.32
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 54,
+                  "active_recipients": 42,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 57.14
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 40,
+                  "active_recipients": 33,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 54.55
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 43,
+                  "active_recipients": 38,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 12,
+                  "assignment_rate_pct": 68.42
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 63,
+                  "active_recipients": 57,
+                  "assigned_recipients": 32,
+                  "unassigned_active_recipients": 25,
+                  "assignment_rate_pct": 56.14
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 21.24,
+                "age_group": 18.57,
+                "region": 13.88
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 170,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.82,
+                "identical_abo_pct": 86.0,
+                "same_region_assignments": 26,
+                "paediatric_assignments": 18,
+                "average_waiting_months": 55.04,
+                "average_dialysis_months": 83.15
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 53,
+                  "active_recipients": 44,
+                  "assigned_recipients": 31,
+                  "unassigned_active_recipients": 13,
+                  "assignment_rate_pct": 70.45
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 40,
+                  "active_recipients": 32,
+                  "assigned_recipients": 17,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 53.12
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 49,
+                  "active_recipients": 45,
+                  "assigned_recipients": 31,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 68.89
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 58,
+                  "active_recipients": 49,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 28,
+                  "assignment_rate_pct": 42.86
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 40,
+                  "active_recipients": 32,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 56.25
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 160,
+                  "active_recipients": 138,
+                  "assigned_recipients": 82,
+                  "unassigned_active_recipients": 56,
+                  "assignment_rate_pct": 59.42
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 54,
+                  "active_recipients": 42,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 12,
+                  "assignment_rate_pct": 71.43
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 40,
+                  "active_recipients": 33,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 54.55
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 43,
+                  "active_recipients": 38,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 52.63
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 63,
+                  "active_recipients": 57,
+                  "assigned_recipients": 32,
+                  "unassigned_active_recipients": 25,
+                  "assignment_rate_pct": 56.14
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 27.6,
+                "age_group": 3.17,
+                "region": 18.8
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 170,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.82,
+                "identical_abo_pct": 100.0,
+                "same_region_assignments": 23,
+                "paediatric_assignments": 17,
+                "average_waiting_months": 80.61,
+                "average_dialysis_months": 58.22
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 53,
+                  "active_recipients": 44,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 16,
+                  "assignment_rate_pct": 63.64
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 40,
+                  "active_recipients": 32,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 8,
+                  "assignment_rate_pct": 75.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 49,
+                  "active_recipients": 45,
+                  "assigned_recipients": 22,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 48.89
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 58,
+                  "active_recipients": 49,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 53.06
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 40,
+                  "active_recipients": 32,
+                  "assigned_recipients": 17,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 53.12
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 160,
+                  "active_recipients": 138,
+                  "assigned_recipients": 83,
+                  "unassigned_active_recipients": 55,
+                  "assignment_rate_pct": 60.14
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 54,
+                  "active_recipients": 42,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 16,
+                  "assignment_rate_pct": 61.9
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 40,
+                  "active_recipients": 33,
+                  "assigned_recipients": 16,
+                  "unassigned_active_recipients": 17,
+                  "assignment_rate_pct": 48.48
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 43,
+                  "active_recipients": 38,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 10,
+                  "assignment_rate_pct": 73.68
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 63,
+                  "active_recipients": 57,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 27,
+                  "assignment_rate_pct": 52.63
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 26.11,
+                "age_group": 7.02,
+                "region": 25.2
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 174,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 57.47,
+                "identical_abo_pct": 81.0,
+                "same_region_assignments": 28,
+                "paediatric_assignments": 20,
+                "average_waiting_months": 82.59,
+                "average_dialysis_months": 55.05
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 42,
+                  "active_recipients": 37,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 13,
+                  "assignment_rate_pct": 64.86
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 52,
+                  "active_recipients": 47,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 51.06
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 53,
+                  "active_recipients": 42,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 66.67
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 53,
+                  "active_recipients": 48,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 24,
+                  "assignment_rate_pct": 50.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 46,
+                  "active_recipients": 38,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 52.63
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 154,
+                  "active_recipients": 136,
+                  "assigned_recipients": 80,
+                  "unassigned_active_recipients": 56,
+                  "assignment_rate_pct": 58.82
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 67,
+                  "active_recipients": 58,
+                  "assigned_recipients": 37,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 63.79
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 41,
+                  "active_recipients": 37,
+                  "assigned_recipients": 16,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 43.24
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 52,
+                  "active_recipients": 45,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 60.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 40,
+                  "active_recipients": 34,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 58.82
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 16.67,
+                "age_group": 6.19,
+                "region": 20.55
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 174,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 57.47,
+                "identical_abo_pct": 80.0,
+                "same_region_assignments": 25,
+                "paediatric_assignments": 17,
+                "average_waiting_months": 58.65,
+                "average_dialysis_months": 78.06
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 42,
+                  "active_recipients": 37,
+                  "assigned_recipients": 19,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 51.35
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 52,
+                  "active_recipients": 47,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 55.32
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 53,
+                  "active_recipients": 42,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 12,
+                  "assignment_rate_pct": 71.43
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 53,
+                  "active_recipients": 48,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 52.08
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 46,
+                  "active_recipients": 38,
+                  "assigned_recipients": 17,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 44.74
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 154,
+                  "active_recipients": 136,
+                  "assigned_recipients": 83,
+                  "unassigned_active_recipients": 53,
+                  "assignment_rate_pct": 61.03
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 67,
+                  "active_recipients": 58,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 31,
+                  "assignment_rate_pct": 46.55
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 41,
+                  "active_recipients": 37,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 8,
+                  "assignment_rate_pct": 78.38
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 52,
+                  "active_recipients": 45,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 19,
+                  "assignment_rate_pct": 57.78
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 40,
+                  "active_recipients": 34,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 16,
+                  "assignment_rate_pct": 52.94
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 20.08,
+                "age_group": 16.29,
+                "region": 31.83
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 174,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 57.47,
+                "identical_abo_pct": 100.0,
+                "same_region_assignments": 32,
+                "paediatric_assignments": 19,
+                "average_waiting_months": 81.95,
+                "average_dialysis_months": 54.91
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 42,
+                  "active_recipients": 37,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 9,
+                  "assignment_rate_pct": 75.68
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 52,
+                  "active_recipients": 47,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 26,
+                  "assignment_rate_pct": 44.68
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 53,
+                  "active_recipients": 42,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 24,
+                  "assignment_rate_pct": 42.86
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 53,
+                  "active_recipients": 48,
+                  "assigned_recipients": 33,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 68.75
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 46,
+                  "active_recipients": 38,
+                  "assigned_recipients": 19,
+                  "unassigned_active_recipients": 19,
+                  "assignment_rate_pct": 50.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 154,
+                  "active_recipients": 136,
+                  "assigned_recipients": 81,
+                  "unassigned_active_recipients": 55,
+                  "assignment_rate_pct": 59.56
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 67,
+                  "active_recipients": 58,
+                  "assigned_recipients": 35,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 60.34
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 41,
+                  "active_recipients": 37,
+                  "assigned_recipients": 16,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 43.24
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 52,
+                  "active_recipients": 45,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 17,
+                  "assignment_rate_pct": 62.22
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 40,
+                  "active_recipients": 34,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 13,
+                  "assignment_rate_pct": 61.76
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 32.82,
+                "age_group": 9.56,
+                "region": 18.98
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 171,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.48,
+                "identical_abo_pct": 92.0,
+                "same_region_assignments": 28,
+                "paediatric_assignments": 15,
+                "average_waiting_months": 81.54,
+                "average_dialysis_months": 56.3
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 59,
+                  "active_recipients": 50,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 54.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 51,
+                  "active_recipients": 45,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 19,
+                  "assignment_rate_pct": 57.78
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 44,
+                  "active_recipients": 39,
+                  "assigned_recipients": 31,
+                  "unassigned_active_recipients": 8,
+                  "assignment_rate_pct": 79.49
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 46,
+                  "active_recipients": 37,
+                  "assigned_recipients": 16,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 43.24
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 41,
+                  "active_recipients": 36,
+                  "assigned_recipients": 15,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 41.67
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 159,
+                  "active_recipients": 135,
+                  "assigned_recipients": 85,
+                  "unassigned_active_recipients": 50,
+                  "assignment_rate_pct": 62.96
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 58,
+                  "active_recipients": 49,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 53.06
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 48,
+                  "active_recipients": 40,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 62.5
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 55,
+                  "active_recipients": 48,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 62.5
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 39,
+                  "active_recipients": 34,
+                  "assigned_recipients": 19,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 55.88
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 36.24,
+                "age_group": 21.3,
+                "region": 9.44
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 171,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.48,
+                "identical_abo_pct": 95.0,
+                "same_region_assignments": 29,
+                "paediatric_assignments": 13,
+                "average_waiting_months": 56.52,
+                "average_dialysis_months": 80.89
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 59,
+                  "active_recipients": 50,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 22,
+                  "assignment_rate_pct": 56.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 51,
+                  "active_recipients": 45,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 17,
+                  "assignment_rate_pct": 62.22
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 44,
+                  "active_recipients": 39,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 11,
+                  "assignment_rate_pct": 71.79
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 46,
+                  "active_recipients": 37,
+                  "assigned_recipients": 16,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 43.24
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 41,
+                  "active_recipients": 36,
+                  "assigned_recipients": 13,
+                  "unassigned_active_recipients": 23,
+                  "assignment_rate_pct": 36.11
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 159,
+                  "active_recipients": 135,
+                  "assigned_recipients": 87,
+                  "unassigned_active_recipients": 48,
+                  "assignment_rate_pct": 64.44
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 58,
+                  "active_recipients": 49,
+                  "assigned_recipients": 32,
+                  "unassigned_active_recipients": 17,
+                  "assignment_rate_pct": 65.31
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 48,
+                  "active_recipients": 40,
+                  "assigned_recipients": 22,
+                  "unassigned_active_recipients": 18,
+                  "assignment_rate_pct": 55.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 55,
+                  "active_recipients": 48,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 20,
+                  "assignment_rate_pct": 58.33
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 39,
+                  "active_recipients": 34,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 16,
+                  "assignment_rate_pct": 52.94
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 28.55,
+                "age_group": 28.33,
+                "region": 12.36
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 100,
+                "unassigned_units": 0,
+                "active_recipient_count": 171,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.48,
+                "identical_abo_pct": 100.0,
+                "same_region_assignments": 23,
+                "paediatric_assignments": 15,
+                "average_waiting_months": 82.87,
+                "average_dialysis_months": 58.2
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 59,
+                  "active_recipients": 50,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 58.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 51,
+                  "active_recipients": 45,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 17,
+                  "assignment_rate_pct": 62.22
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 44,
+                  "active_recipients": 39,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 64.1
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 46,
+                  "active_recipients": 37,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 19,
+                  "assignment_rate_pct": 48.65
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 41,
+                  "active_recipients": 36,
+                  "assigned_recipients": 15,
+                  "unassigned_active_recipients": 21,
+                  "assignment_rate_pct": 41.67
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 159,
+                  "active_recipients": 135,
+                  "assigned_recipients": 85,
+                  "unassigned_active_recipients": 50,
+                  "assignment_rate_pct": 62.96
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 58,
+                  "active_recipients": 49,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 22,
+                  "assignment_rate_pct": 55.1
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 48,
+                  "active_recipients": 40,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 15,
+                  "assignment_rate_pct": 62.5
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 55,
+                  "active_recipients": 48,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 20,
+                  "assignment_rate_pct": 58.33
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 39,
+                  "active_recipients": 34,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 14,
+                  "assignment_rate_pct": 58.82
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 15.45,
+                "age_group": 21.3,
+                "region": 7.4
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "waiting_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 100,
+              "minimum": 100,
+              "maximum": 100,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 0,
+              "minimum": 0,
+              "maximum": 0,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 58.26,
+              "minimum": 57.47,
+              "maximum": 58.82,
+              "population_sd": 0.57
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 87.67,
+              "minimum": 81.0,
+              "maximum": 92.0,
+              "population_sd": 4.78
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 81.56,
+              "minimum": 80.56,
+              "maximum": 82.59,
+              "population_sd": 0.83
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 57.0,
+              "minimum": 55.05,
+              "maximum": 59.65,
+              "population_sd": 1.94
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 16.33,
+              "minimum": 14,
+              "maximum": 20,
+              "population_sd": 2.62
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 24.72,
+              "minimum": 16.67,
+              "maximum": 36.24,
+              "population_sd": 8.36
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 15.35,
+              "minimum": 6.19,
+              "maximum": 21.3,
+              "population_sd": 6.57
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 14.62,
+              "minimum": 9.44,
+              "maximum": 20.55,
+              "population_sd": 4.57
+            }
+          }
+        },
+        "dialysis_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 100,
+              "minimum": 100,
+              "maximum": 100,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 0,
+              "minimum": 0,
+              "maximum": 0,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 58.26,
+              "minimum": 57.47,
+              "maximum": 58.82,
+              "population_sd": 0.57
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 87.0,
+              "minimum": 80.0,
+              "maximum": 95.0,
+              "population_sd": 6.16
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 56.74,
+              "minimum": 55.04,
+              "maximum": 58.65,
+              "population_sd": 1.48
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 80.7,
+              "minimum": 78.06,
+              "maximum": 83.15,
+              "population_sd": 2.08
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 16,
+              "minimum": 13,
+              "maximum": 18,
+              "population_sd": 2.16
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 25.41,
+              "minimum": 20.08,
+              "maximum": 28.55,
+              "population_sd": 3.79
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 15.93,
+              "minimum": 3.17,
+              "maximum": 28.33,
+              "population_sd": 10.27
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 21.0,
+              "minimum": 12.36,
+              "maximum": 31.83,
+              "population_sd": 8.1
+            }
+          }
+        },
+        "identical_abo_first": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 100,
+              "minimum": 100,
+              "maximum": 100,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 0,
+              "minimum": 0,
+              "maximum": 0,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 58.26,
+              "minimum": 57.47,
+              "maximum": 58.82,
+              "population_sd": 0.57
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 81.81,
+              "minimum": 80.61,
+              "maximum": 82.87,
+              "population_sd": 0.93
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 57.11,
+              "minimum": 54.91,
+              "maximum": 58.22,
+              "population_sd": 1.56
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 17,
+              "minimum": 15,
+              "maximum": 19,
+              "population_sd": 1.63
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 24.79,
+              "minimum": 15.45,
+              "maximum": 32.82,
+              "population_sd": 7.15
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 12.63,
+              "minimum": 7.02,
+              "maximum": 21.3,
+              "population_sd": 6.22
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 17.19,
+              "minimum": 7.4,
+              "maximum": 25.2,
+              "population_sd": 7.38
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "evaluation_200x120",
+      "donor_units": 200,
+      "recipients": 120,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "simulation_count": 9,
+      "source_sha256": "cc5d012f0a17a5160f9a5f2db96cee0f1e9177010a9df8ba658c0836204a0ed3",
+      "evaluation_version": "0.1.0",
+      "runs": [
+        {
+          "seed": 42,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 104,
+                "unassigned_units": 96,
+                "active_recipient_count": 104,
+                "simulated_utilization_pct": 52.0,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 87.5,
+                "same_region_assignments": 29,
+                "paediatric_assignments": 19,
+                "average_waiting_months": 55.32,
+                "average_dialysis_months": 61.0
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 33,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 23,
+                  "active_recipients": 18,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 29,
+                  "active_recipients": 27,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 35,
+                  "active_recipients": 30,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 23,
+                  "active_recipients": 19,
+                  "assigned_recipients": 19,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 97,
+                  "active_recipients": 85,
+                  "assigned_recipients": 85,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 37,
+                  "active_recipients": 33,
+                  "assigned_recipients": 33,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 27,
+                  "active_recipients": 23,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 24,
+                  "active_recipients": 20,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 32,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 96
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 104,
+                "unassigned_units": 96,
+                "active_recipient_count": 104,
+                "simulated_utilization_pct": 52.0,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 86.54,
+                "same_region_assignments": 26,
+                "paediatric_assignments": 19,
+                "average_waiting_months": 55.32,
+                "average_dialysis_months": 61.0
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 33,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 23,
+                  "active_recipients": 18,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 29,
+                  "active_recipients": 27,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 35,
+                  "active_recipients": 30,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 23,
+                  "active_recipients": 19,
+                  "assigned_recipients": 19,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 97,
+                  "active_recipients": 85,
+                  "assigned_recipients": 85,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 37,
+                  "active_recipients": 33,
+                  "assigned_recipients": 33,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 27,
+                  "active_recipients": 23,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 24,
+                  "active_recipients": 20,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 32,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 96
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 104,
+                "unassigned_units": 96,
+                "active_recipient_count": 104,
+                "simulated_utilization_pct": 52.0,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 94.23,
+                "same_region_assignments": 34,
+                "paediatric_assignments": 19,
+                "average_waiting_months": 55.32,
+                "average_dialysis_months": 61.0
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 33,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 23,
+                  "active_recipients": 18,
+                  "assigned_recipients": 18,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 29,
+                  "active_recipients": 27,
+                  "assigned_recipients": 27,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 35,
+                  "active_recipients": 30,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 23,
+                  "active_recipients": 19,
+                  "assigned_recipients": 19,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 97,
+                  "active_recipients": 85,
+                  "assigned_recipients": 85,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 37,
+                  "active_recipients": 33,
+                  "assigned_recipients": 33,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 27,
+                  "active_recipients": 23,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 24,
+                  "active_recipients": 20,
+                  "assigned_recipients": 20,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 32,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 96
+              }
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 105,
+                "unassigned_units": 95,
+                "active_recipient_count": 105,
+                "simulated_utilization_pct": 52.5,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 85.71,
+                "same_region_assignments": 21,
+                "paediatric_assignments": 25,
+                "average_waiting_months": 55.77,
+                "average_dialysis_months": 52.11
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 25,
+                  "active_recipients": 22,
+                  "assigned_recipients": 22,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 30,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 32,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 33,
+                  "active_recipients": 30,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 28,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 92,
+                  "active_recipients": 80,
+                  "assigned_recipients": 80,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 38,
+                  "active_recipients": 31,
+                  "assigned_recipients": 31,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 25,
+                  "active_recipients": 24,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 33,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 24,
+                  "active_recipients": 21,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 95
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 105,
+                "unassigned_units": 95,
+                "active_recipient_count": 105,
+                "simulated_utilization_pct": 52.5,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 82.86,
+                "same_region_assignments": 26,
+                "paediatric_assignments": 25,
+                "average_waiting_months": 55.77,
+                "average_dialysis_months": 52.11
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 25,
+                  "active_recipients": 22,
+                  "assigned_recipients": 22,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 30,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 32,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 33,
+                  "active_recipients": 30,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 28,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 92,
+                  "active_recipients": 80,
+                  "assigned_recipients": 80,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 38,
+                  "active_recipients": 31,
+                  "assigned_recipients": 31,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 25,
+                  "active_recipients": 24,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 33,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 24,
+                  "active_recipients": 21,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 95
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 105,
+                "unassigned_units": 95,
+                "active_recipient_count": 105,
+                "simulated_utilization_pct": 52.5,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 89.52,
+                "same_region_assignments": 26,
+                "paediatric_assignments": 25,
+                "average_waiting_months": 55.77,
+                "average_dialysis_months": 52.11
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 25,
+                  "active_recipients": 22,
+                  "assigned_recipients": 22,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 30,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 32,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 33,
+                  "active_recipients": 30,
+                  "assigned_recipients": 30,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 28,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 92,
+                  "active_recipients": 80,
+                  "assigned_recipients": 80,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 38,
+                  "active_recipients": 31,
+                  "assigned_recipients": 31,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 25,
+                  "active_recipients": 24,
+                  "assigned_recipients": 24,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 33,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 24,
+                  "active_recipients": 21,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 95
+              }
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 103,
+                "unassigned_units": 97,
+                "active_recipient_count": 103,
+                "simulated_utilization_pct": 51.5,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 91.26,
+                "same_region_assignments": 24,
+                "paediatric_assignments": 25,
+                "average_waiting_months": 60.8,
+                "average_dialysis_months": 55.96
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 32,
+                  "active_recipients": 26,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 29,
+                  "active_recipients": 26,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 31,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 28,
+                  "active_recipients": 23,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 27,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 93,
+                  "active_recipients": 78,
+                  "assigned_recipients": 78,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 33,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 30,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 32,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 25,
+                  "active_recipients": 21,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 97
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 103,
+                "unassigned_units": 97,
+                "active_recipient_count": 103,
+                "simulated_utilization_pct": 51.5,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 91.26,
+                "same_region_assignments": 24,
+                "paediatric_assignments": 25,
+                "average_waiting_months": 60.8,
+                "average_dialysis_months": 55.96
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 32,
+                  "active_recipients": 26,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 29,
+                  "active_recipients": 26,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 31,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 28,
+                  "active_recipients": 23,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 27,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 93,
+                  "active_recipients": 78,
+                  "assigned_recipients": 78,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 33,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 30,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 32,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 25,
+                  "active_recipients": 21,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 97
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 103,
+                "unassigned_units": 97,
+                "active_recipient_count": 103,
+                "simulated_utilization_pct": 51.5,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 96.12,
+                "same_region_assignments": 19,
+                "paediatric_assignments": 25,
+                "average_waiting_months": 60.8,
+                "average_dialysis_months": 55.96
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 32,
+                  "active_recipients": 26,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 29,
+                  "active_recipients": 26,
+                  "assigned_recipients": 26,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 31,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 28,
+                  "active_recipients": 23,
+                  "assigned_recipients": 23,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 27,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 93,
+                  "active_recipients": 78,
+                  "assigned_recipients": 78,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 33,
+                  "active_recipients": 28,
+                  "assigned_recipients": 28,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 30,
+                  "active_recipients": 25,
+                  "assigned_recipients": 25,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 32,
+                  "active_recipients": 29,
+                  "assigned_recipients": 29,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 25,
+                  "active_recipients": 21,
+                  "assigned_recipients": 21,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 97
+              }
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "waiting_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 104,
+              "minimum": 103,
+              "maximum": 105,
+              "population_sd": 0.82
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 96,
+              "minimum": 95,
+              "maximum": 97,
+              "population_sd": 0.82
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 52.0,
+              "minimum": 51.5,
+              "maximum": 52.5,
+              "population_sd": 0.41
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 88.16,
+              "minimum": 85.71,
+              "maximum": 91.26,
+              "population_sd": 2.31
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 57.3,
+              "minimum": 55.32,
+              "maximum": 60.8,
+              "population_sd": 2.48
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 56.36,
+              "minimum": 52.11,
+              "maximum": 61.0,
+              "population_sd": 3.64
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 23,
+              "minimum": 19,
+              "maximum": 25,
+              "population_sd": 2.83
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            }
+          }
+        },
+        "dialysis_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 104,
+              "minimum": 103,
+              "maximum": 105,
+              "population_sd": 0.82
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 96,
+              "minimum": 95,
+              "maximum": 97,
+              "population_sd": 0.82
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 52.0,
+              "minimum": 51.5,
+              "maximum": 52.5,
+              "population_sd": 0.41
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 86.89,
+              "minimum": 82.86,
+              "maximum": 91.26,
+              "population_sd": 3.44
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 57.3,
+              "minimum": 55.32,
+              "maximum": 60.8,
+              "population_sd": 2.48
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 56.36,
+              "minimum": 52.11,
+              "maximum": 61.0,
+              "population_sd": 3.64
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 23,
+              "minimum": 19,
+              "maximum": 25,
+              "population_sd": 2.83
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            }
+          }
+        },
+        "identical_abo_first": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 104,
+              "minimum": 103,
+              "maximum": 105,
+              "population_sd": 0.82
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 96,
+              "minimum": 95,
+              "maximum": 97,
+              "population_sd": 0.82
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 52.0,
+              "minimum": 51.5,
+              "maximum": 52.5,
+              "population_sd": 0.41
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 93.29,
+              "minimum": 89.52,
+              "maximum": 96.12,
+              "population_sd": 2.78
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 57.3,
+              "minimum": 55.32,
+              "maximum": 60.8,
+              "population_sd": 2.48
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 56.36,
+              "minimum": 52.11,
+              "maximum": 61.0,
+              "population_sd": 3.64
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 23,
+              "minimum": 19,
+              "maximum": 25,
+              "population_sd": 2.83
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "stress_500x1000",
+      "donor_units": 500,
+      "recipients": 1000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "simulation_count": 9,
+      "source_sha256": "9e5634b6e29413bd8c9057e7d0dd7a1a7417d5f39f73dd6a6a5ab7e2911c0f08",
+      "evaluation_version": "0.1.0",
+      "runs": [
+        {
+          "seed": 42,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 839,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 59.59,
+                "identical_abo_pct": 94.6,
+                "same_region_assignments": 133,
+                "paediatric_assignments": 70,
+                "average_waiting_months": 80.44,
+                "average_dialysis_months": 59.42
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 249,
+                  "active_recipients": 205,
+                  "assigned_recipients": 114,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 55.61
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 119,
+                  "unassigned_active_recipients": 82,
+                  "assignment_rate_pct": 59.2
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 264,
+                  "active_recipients": 235,
+                  "assigned_recipients": 149,
+                  "unassigned_active_recipients": 86,
+                  "assignment_rate_pct": 63.4
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 248,
+                  "active_recipients": 198,
+                  "assigned_recipients": 118,
+                  "unassigned_active_recipients": 80,
+                  "assignment_rate_pct": 59.6
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 198,
+                  "active_recipients": 166,
+                  "assigned_recipients": 70,
+                  "unassigned_active_recipients": 96,
+                  "assignment_rate_pct": 42.17
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 802,
+                  "active_recipients": 673,
+                  "assigned_recipients": 430,
+                  "unassigned_active_recipients": 243,
+                  "assignment_rate_pct": 63.89
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 241,
+                  "active_recipients": 199,
+                  "assigned_recipients": 113,
+                  "unassigned_active_recipients": 86,
+                  "assignment_rate_pct": 56.78
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 256,
+                  "active_recipients": 221,
+                  "assigned_recipients": 125,
+                  "unassigned_active_recipients": 96,
+                  "assignment_rate_pct": 56.56
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 245,
+                  "active_recipients": 209,
+                  "assigned_recipients": 131,
+                  "unassigned_active_recipients": 78,
+                  "assignment_rate_pct": 62.68
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 258,
+                  "active_recipients": 210,
+                  "assigned_recipients": 131,
+                  "unassigned_active_recipients": 79,
+                  "assignment_rate_pct": 62.38
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 7.79,
+                "age_group": 21.72,
+                "region": 6.12
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 839,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 59.59,
+                "identical_abo_pct": 90.4,
+                "same_region_assignments": 130,
+                "paediatric_assignments": 75,
+                "average_waiting_months": 57.89,
+                "average_dialysis_months": 81.97
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 249,
+                  "active_recipients": 205,
+                  "assigned_recipients": 119,
+                  "unassigned_active_recipients": 86,
+                  "assignment_rate_pct": 58.05
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 113,
+                  "unassigned_active_recipients": 88,
+                  "assignment_rate_pct": 56.22
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 264,
+                  "active_recipients": 235,
+                  "assigned_recipients": 161,
+                  "unassigned_active_recipients": 74,
+                  "assignment_rate_pct": 68.51
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 248,
+                  "active_recipients": 198,
+                  "assigned_recipients": 107,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 54.04
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 198,
+                  "active_recipients": 166,
+                  "assigned_recipients": 75,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 45.18
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 802,
+                  "active_recipients": 673,
+                  "assigned_recipients": 425,
+                  "unassigned_active_recipients": 248,
+                  "assignment_rate_pct": 63.15
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 241,
+                  "active_recipients": 199,
+                  "assigned_recipients": 118,
+                  "unassigned_active_recipients": 81,
+                  "assignment_rate_pct": 59.3
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 256,
+                  "active_recipients": 221,
+                  "assigned_recipients": 134,
+                  "unassigned_active_recipients": 87,
+                  "assignment_rate_pct": 60.63
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 245,
+                  "active_recipients": 209,
+                  "assigned_recipients": 125,
+                  "unassigned_active_recipients": 84,
+                  "assignment_rate_pct": 59.81
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 258,
+                  "active_recipients": 210,
+                  "assigned_recipients": 123,
+                  "unassigned_active_recipients": 87,
+                  "assignment_rate_pct": 58.57
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 14.47,
+                "age_group": 17.97,
+                "region": 2.06
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 839,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 59.59,
+                "identical_abo_pct": 100.0,
+                "same_region_assignments": 117,
+                "paediatric_assignments": 72,
+                "average_waiting_months": 80.64,
+                "average_dialysis_months": 59.05
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 249,
+                  "active_recipients": 205,
+                  "assigned_recipients": 117,
+                  "unassigned_active_recipients": 88,
+                  "assignment_rate_pct": 57.07
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 121,
+                  "unassigned_active_recipients": 80,
+                  "assignment_rate_pct": 60.2
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 264,
+                  "active_recipients": 235,
+                  "assigned_recipients": 132,
+                  "unassigned_active_recipients": 103,
+                  "assignment_rate_pct": 56.17
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 248,
+                  "active_recipients": 198,
+                  "assigned_recipients": 130,
+                  "unassigned_active_recipients": 68,
+                  "assignment_rate_pct": 65.66
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 198,
+                  "active_recipients": 166,
+                  "assigned_recipients": 72,
+                  "unassigned_active_recipients": 94,
+                  "assignment_rate_pct": 43.37
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 802,
+                  "active_recipients": 673,
+                  "assigned_recipients": 428,
+                  "unassigned_active_recipients": 245,
+                  "assignment_rate_pct": 63.6
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 241,
+                  "active_recipients": 199,
+                  "assigned_recipients": 119,
+                  "unassigned_active_recipients": 80,
+                  "assignment_rate_pct": 59.8
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 256,
+                  "active_recipients": 221,
+                  "assigned_recipients": 120,
+                  "unassigned_active_recipients": 101,
+                  "assignment_rate_pct": 54.3
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 245,
+                  "active_recipients": 209,
+                  "assigned_recipients": 133,
+                  "unassigned_active_recipients": 76,
+                  "assignment_rate_pct": 63.64
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 258,
+                  "active_recipients": 210,
+                  "assigned_recipients": 128,
+                  "unassigned_active_recipients": 82,
+                  "assignment_rate_pct": 60.95
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 9.49,
+                "age_group": 20.22,
+                "region": 9.34
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 855,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.48,
+                "identical_abo_pct": 94.0,
+                "same_region_assignments": 108,
+                "paediatric_assignments": 90,
+                "average_waiting_months": 82.37,
+                "average_dialysis_months": 58.75
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 247,
+                  "active_recipients": 224,
+                  "assigned_recipients": 143,
+                  "unassigned_active_recipients": 81,
+                  "assignment_rate_pct": 63.84
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 247,
+                  "active_recipients": 208,
+                  "assigned_recipients": 105,
+                  "unassigned_active_recipients": 103,
+                  "assignment_rate_pct": 50.48
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 250,
+                  "active_recipients": 203,
+                  "assigned_recipients": 131,
+                  "unassigned_active_recipients": 72,
+                  "assignment_rate_pct": 64.53
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 256,
+                  "active_recipients": 220,
+                  "assigned_recipients": 121,
+                  "unassigned_active_recipients": 99,
+                  "assignment_rate_pct": 55.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 228,
+                  "active_recipients": 193,
+                  "assigned_recipients": 90,
+                  "unassigned_active_recipients": 103,
+                  "assignment_rate_pct": 46.63
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 772,
+                  "active_recipients": 662,
+                  "assigned_recipients": 410,
+                  "unassigned_active_recipients": 252,
+                  "assignment_rate_pct": 61.93
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 280,
+                  "active_recipients": 229,
+                  "assigned_recipients": 136,
+                  "unassigned_active_recipients": 93,
+                  "assignment_rate_pct": 59.39
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 243,
+                  "active_recipients": 218,
+                  "assigned_recipients": 124,
+                  "unassigned_active_recipients": 94,
+                  "assignment_rate_pct": 56.88
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 247,
+                  "active_recipients": 213,
+                  "assigned_recipients": 128,
+                  "unassigned_active_recipients": 85,
+                  "assignment_rate_pct": 60.09
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 230,
+                  "active_recipients": 195,
+                  "assigned_recipients": 112,
+                  "unassigned_active_recipients": 83,
+                  "assignment_rate_pct": 57.44
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 14.05,
+                "age_group": 15.3,
+                "region": 3.21
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 855,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.48,
+                "identical_abo_pct": 93.8,
+                "same_region_assignments": 115,
+                "paediatric_assignments": 97,
+                "average_waiting_months": 58.29,
+                "average_dialysis_months": 82.52
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 247,
+                  "active_recipients": 224,
+                  "assigned_recipients": 144,
+                  "unassigned_active_recipients": 80,
+                  "assignment_rate_pct": 64.29
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 247,
+                  "active_recipients": 208,
+                  "assigned_recipients": 115,
+                  "unassigned_active_recipients": 93,
+                  "assignment_rate_pct": 55.29
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 250,
+                  "active_recipients": 203,
+                  "assigned_recipients": 126,
+                  "unassigned_active_recipients": 77,
+                  "assignment_rate_pct": 62.07
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 256,
+                  "active_recipients": 220,
+                  "assigned_recipients": 115,
+                  "unassigned_active_recipients": 105,
+                  "assignment_rate_pct": 52.27
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 228,
+                  "active_recipients": 193,
+                  "assigned_recipients": 97,
+                  "unassigned_active_recipients": 96,
+                  "assignment_rate_pct": 50.26
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 772,
+                  "active_recipients": 662,
+                  "assigned_recipients": 403,
+                  "unassigned_active_recipients": 259,
+                  "assignment_rate_pct": 60.88
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 280,
+                  "active_recipients": 229,
+                  "assigned_recipients": 129,
+                  "unassigned_active_recipients": 100,
+                  "assignment_rate_pct": 56.33
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 243,
+                  "active_recipients": 218,
+                  "assigned_recipients": 133,
+                  "unassigned_active_recipients": 85,
+                  "assignment_rate_pct": 61.01
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 247,
+                  "active_recipients": 213,
+                  "assigned_recipients": 125,
+                  "unassigned_active_recipients": 88,
+                  "assignment_rate_pct": 58.69
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 230,
+                  "active_recipients": 195,
+                  "assigned_recipients": 113,
+                  "unassigned_active_recipients": 82,
+                  "assignment_rate_pct": 57.95
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 12.01,
+                "age_group": 10.62,
+                "region": 4.68
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 855,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 58.48,
+                "identical_abo_pct": 100.0,
+                "same_region_assignments": 119,
+                "paediatric_assignments": 87,
+                "average_waiting_months": 82.57,
+                "average_dialysis_months": 58.98
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 247,
+                  "active_recipients": 224,
+                  "assigned_recipients": 144,
+                  "unassigned_active_recipients": 80,
+                  "assignment_rate_pct": 64.29
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 247,
+                  "active_recipients": 208,
+                  "assigned_recipients": 102,
+                  "unassigned_active_recipients": 106,
+                  "assignment_rate_pct": 49.04
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 250,
+                  "active_recipients": 203,
+                  "assigned_recipients": 117,
+                  "unassigned_active_recipients": 86,
+                  "assignment_rate_pct": 57.64
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 256,
+                  "active_recipients": 220,
+                  "assigned_recipients": 137,
+                  "unassigned_active_recipients": 83,
+                  "assignment_rate_pct": 62.27
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 228,
+                  "active_recipients": 193,
+                  "assigned_recipients": 87,
+                  "unassigned_active_recipients": 106,
+                  "assignment_rate_pct": 45.08
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 772,
+                  "active_recipients": 662,
+                  "assigned_recipients": 413,
+                  "unassigned_active_recipients": 249,
+                  "assignment_rate_pct": 62.39
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 280,
+                  "active_recipients": 229,
+                  "assigned_recipients": 138,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 60.26
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 243,
+                  "active_recipients": 218,
+                  "assigned_recipients": 123,
+                  "unassigned_active_recipients": 95,
+                  "assignment_rate_pct": 56.42
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 247,
+                  "active_recipients": 213,
+                  "assigned_recipients": 128,
+                  "unassigned_active_recipients": 85,
+                  "assignment_rate_pct": 60.09
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 230,
+                  "active_recipients": 195,
+                  "assigned_recipients": 111,
+                  "unassigned_active_recipients": 84,
+                  "assignment_rate_pct": 56.92
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 15.25,
+                "age_group": 17.31,
+                "region": 3.84
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 838,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 59.67,
+                "identical_abo_pct": 98.0,
+                "same_region_assignments": 125,
+                "paediatric_assignments": 80,
+                "average_waiting_months": 82.01,
+                "average_dialysis_months": 57.45
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 266,
+                  "active_recipients": 224,
+                  "assigned_recipients": 136,
+                  "unassigned_active_recipients": 88,
+                  "assignment_rate_pct": 60.71
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 245,
+                  "active_recipients": 212,
+                  "assigned_recipients": 121,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 57.08
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 253,
+                  "active_recipients": 213,
+                  "assigned_recipients": 133,
+                  "unassigned_active_recipients": 80,
+                  "assignment_rate_pct": 62.44
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 236,
+                  "active_recipients": 189,
+                  "assigned_recipients": 110,
+                  "unassigned_active_recipients": 79,
+                  "assignment_rate_pct": 58.2
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 209,
+                  "active_recipients": 177,
+                  "assigned_recipients": 80,
+                  "unassigned_active_recipients": 97,
+                  "assignment_rate_pct": 45.2
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 791,
+                  "active_recipients": 661,
+                  "assigned_recipients": 420,
+                  "unassigned_active_recipients": 241,
+                  "assignment_rate_pct": 63.54
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 259,
+                  "active_recipients": 223,
+                  "assigned_recipients": 131,
+                  "unassigned_active_recipients": 92,
+                  "assignment_rate_pct": 58.74
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 261,
+                  "active_recipients": 216,
+                  "assigned_recipients": 126,
+                  "unassigned_active_recipients": 90,
+                  "assignment_rate_pct": 58.33
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 241,
+                  "active_recipients": 198,
+                  "assigned_recipients": 114,
+                  "unassigned_active_recipients": 84,
+                  "assignment_rate_pct": 57.58
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 129,
+                  "unassigned_active_recipients": 72,
+                  "assignment_rate_pct": 64.18
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 5.37,
+                "age_group": 18.34,
+                "region": 6.6
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 838,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 59.67,
+                "identical_abo_pct": 95.4,
+                "same_region_assignments": 123,
+                "paediatric_assignments": 91,
+                "average_waiting_months": 57.61,
+                "average_dialysis_months": 81.53
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 266,
+                  "active_recipients": 224,
+                  "assigned_recipients": 129,
+                  "unassigned_active_recipients": 95,
+                  "assignment_rate_pct": 57.59
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 245,
+                  "active_recipients": 212,
+                  "assigned_recipients": 129,
+                  "unassigned_active_recipients": 83,
+                  "assignment_rate_pct": 60.85
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 253,
+                  "active_recipients": 213,
+                  "assigned_recipients": 139,
+                  "unassigned_active_recipients": 74,
+                  "assignment_rate_pct": 65.26
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 236,
+                  "active_recipients": 189,
+                  "assigned_recipients": 103,
+                  "unassigned_active_recipients": 86,
+                  "assignment_rate_pct": 54.5
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 209,
+                  "active_recipients": 177,
+                  "assigned_recipients": 91,
+                  "unassigned_active_recipients": 86,
+                  "assignment_rate_pct": 51.41
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 791,
+                  "active_recipients": 661,
+                  "assigned_recipients": 409,
+                  "unassigned_active_recipients": 252,
+                  "assignment_rate_pct": 61.88
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 259,
+                  "active_recipients": 223,
+                  "assigned_recipients": 145,
+                  "unassigned_active_recipients": 78,
+                  "assignment_rate_pct": 65.02
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 261,
+                  "active_recipients": 216,
+                  "assigned_recipients": 125,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 57.87
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 241,
+                  "active_recipients": 198,
+                  "assigned_recipients": 111,
+                  "unassigned_active_recipients": 87,
+                  "assignment_rate_pct": 56.06
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 119,
+                  "unassigned_active_recipients": 82,
+                  "assignment_rate_pct": 59.2
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 10.76,
+                "age_group": 10.46,
+                "region": 8.96
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 500,
+                "unassigned_units": 0,
+                "active_recipient_count": 838,
+                "simulated_utilization_pct": 100.0,
+                "active_recipient_coverage_pct": 59.67,
+                "identical_abo_pct": 100.0,
+                "same_region_assignments": 133,
+                "paediatric_assignments": 77,
+                "average_waiting_months": 82.08,
+                "average_dialysis_months": 58.07
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 266,
+                  "active_recipients": 224,
+                  "assigned_recipients": 135,
+                  "unassigned_active_recipients": 89,
+                  "assignment_rate_pct": 60.27
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 245,
+                  "active_recipients": 212,
+                  "assigned_recipients": 122,
+                  "unassigned_active_recipients": 90,
+                  "assignment_rate_pct": 57.55
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 253,
+                  "active_recipients": 213,
+                  "assigned_recipients": 128,
+                  "unassigned_active_recipients": 85,
+                  "assignment_rate_pct": 60.09
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 236,
+                  "active_recipients": 189,
+                  "assigned_recipients": 115,
+                  "unassigned_active_recipients": 74,
+                  "assignment_rate_pct": 60.85
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 209,
+                  "active_recipients": 177,
+                  "assigned_recipients": 77,
+                  "unassigned_active_recipients": 100,
+                  "assignment_rate_pct": 43.5
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 791,
+                  "active_recipients": 661,
+                  "assigned_recipients": 423,
+                  "unassigned_active_recipients": 238,
+                  "assignment_rate_pct": 63.99
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 259,
+                  "active_recipients": 223,
+                  "assigned_recipients": 132,
+                  "unassigned_active_recipients": 91,
+                  "assignment_rate_pct": 59.19
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 261,
+                  "active_recipients": 216,
+                  "assigned_recipients": 127,
+                  "unassigned_active_recipients": 89,
+                  "assignment_rate_pct": 58.8
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 241,
+                  "active_recipients": 198,
+                  "assigned_recipients": 115,
+                  "unassigned_active_recipients": 83,
+                  "assignment_rate_pct": 58.08
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 126,
+                  "unassigned_active_recipients": 75,
+                  "assignment_rate_pct": 62.69
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 3.3,
+                "age_group": 20.49,
+                "region": 4.61
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 0
+              }
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "waiting_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 500,
+              "minimum": 500,
+              "maximum": 500,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 0,
+              "minimum": 0,
+              "maximum": 0,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 59.25,
+              "minimum": 58.48,
+              "maximum": 59.67,
+              "population_sd": 0.54
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 95.53,
+              "minimum": 94.0,
+              "maximum": 98.0,
+              "population_sd": 1.76
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 81.61,
+              "minimum": 80.44,
+              "maximum": 82.37,
+              "population_sd": 0.84
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 58.54,
+              "minimum": 57.45,
+              "maximum": 59.42,
+              "population_sd": 0.82
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 80,
+              "minimum": 70,
+              "maximum": 90,
+              "population_sd": 8.16
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 9.07,
+              "minimum": 5.37,
+              "maximum": 14.05,
+              "population_sd": 3.66
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 18.45,
+              "minimum": 15.3,
+              "maximum": 21.72,
+              "population_sd": 2.62
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 5.31,
+              "minimum": 3.21,
+              "maximum": 6.6,
+              "population_sd": 1.5
+            }
+          }
+        },
+        "dialysis_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 500,
+              "minimum": 500,
+              "maximum": 500,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 0,
+              "minimum": 0,
+              "maximum": 0,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 59.25,
+              "minimum": 58.48,
+              "maximum": 59.67,
+              "population_sd": 0.54
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 93.2,
+              "minimum": 90.4,
+              "maximum": 95.4,
+              "population_sd": 2.08
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 57.93,
+              "minimum": 57.61,
+              "maximum": 58.29,
+              "population_sd": 0.28
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 82.01,
+              "minimum": 81.53,
+              "maximum": 82.52,
+              "population_sd": 0.4
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 87.67,
+              "minimum": 75,
+              "maximum": 97,
+              "population_sd": 9.29
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 12.41,
+              "minimum": 10.76,
+              "maximum": 14.47,
+              "population_sd": 1.54
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 13.02,
+              "minimum": 10.46,
+              "maximum": 17.97,
+              "population_sd": 3.5
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 5.23,
+              "minimum": 2.06,
+              "maximum": 8.96,
+              "population_sd": 2.84
+            }
+          }
+        },
+        "identical_abo_first": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 3,
+              "mean": 500,
+              "minimum": 500,
+              "maximum": 500,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 3,
+              "mean": 0,
+              "minimum": 0,
+              "maximum": 0,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 3,
+              "mean": 59.25,
+              "minimum": 58.48,
+              "maximum": 59.67,
+              "population_sd": 0.54
+            },
+            "identical_abo_pct": {
+              "defined_runs": 3,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "average_waiting_months": {
+              "defined_runs": 3,
+              "mean": 81.76,
+              "minimum": 80.64,
+              "maximum": 82.57,
+              "population_sd": 0.82
+            },
+            "average_dialysis_months": {
+              "defined_runs": 3,
+              "mean": 58.7,
+              "minimum": 58.07,
+              "maximum": 59.05,
+              "population_sd": 0.45
+            },
+            "paediatric_assignments": {
+              "defined_runs": 3,
+              "mean": 78.67,
+              "minimum": 72,
+              "maximum": 87,
+              "population_sd": 6.24
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 3,
+              "mean": 9.35,
+              "minimum": 3.3,
+              "maximum": 15.25,
+              "population_sd": 4.88
+            },
+            "age_group": {
+              "defined_runs": 3,
+              "mean": 19.34,
+              "minimum": 17.31,
+              "maximum": 20.49,
+              "population_sd": 1.44
+            },
+            "region": {
+              "defined_runs": 3,
+              "mean": 5.93,
+              "minimum": 3.84,
+              "maximum": 9.34,
+              "population_sd": 2.43
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "stress_1000x1000",
+      "donor_units": 1000,
+      "recipients": 1000,
+      "seeds": [
+        42
+      ],
+      "simulation_count": 3,
+      "source_sha256": "a0df2fe0fb9e6ed13ef5864e199264bd86c0a1fba8b7db0f39db0411bbc2424a",
+      "evaluation_version": "0.1.0",
+      "runs": [
+        {
+          "seed": 42,
+          "strategies": {
+            "waiting_time": {
+              "metrics": {
+                "assigned_units": 839,
+                "unassigned_units": 161,
+                "active_recipient_count": 839,
+                "simulated_utilization_pct": 83.9,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 92.85,
+                "same_region_assignments": 219,
+                "paediatric_assignments": 166,
+                "average_waiting_months": 56.85,
+                "average_dialysis_months": 57.72
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 249,
+                  "active_recipients": 205,
+                  "assigned_recipients": 205,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 201,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 264,
+                  "active_recipients": 235,
+                  "assigned_recipients": 235,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 248,
+                  "active_recipients": 198,
+                  "assigned_recipients": 198,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 198,
+                  "active_recipients": 166,
+                  "assigned_recipients": 166,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 802,
+                  "active_recipients": 673,
+                  "assigned_recipients": 673,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 241,
+                  "active_recipients": 199,
+                  "assigned_recipients": 199,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 256,
+                  "active_recipients": 221,
+                  "assigned_recipients": 221,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 245,
+                  "active_recipients": 209,
+                  "assigned_recipients": 209,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 258,
+                  "active_recipients": 210,
+                  "assigned_recipients": 210,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 161
+              }
+            },
+            "dialysis_time": {
+              "metrics": {
+                "assigned_units": 839,
+                "unassigned_units": 161,
+                "active_recipient_count": 839,
+                "simulated_utilization_pct": 83.9,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 92.61,
+                "same_region_assignments": 230,
+                "paediatric_assignments": 166,
+                "average_waiting_months": 56.85,
+                "average_dialysis_months": 57.72
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 249,
+                  "active_recipients": 205,
+                  "assigned_recipients": 205,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 201,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 264,
+                  "active_recipients": 235,
+                  "assigned_recipients": 235,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 248,
+                  "active_recipients": 198,
+                  "assigned_recipients": 198,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 198,
+                  "active_recipients": 166,
+                  "assigned_recipients": 166,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 802,
+                  "active_recipients": 673,
+                  "assigned_recipients": 673,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 241,
+                  "active_recipients": 199,
+                  "assigned_recipients": 199,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 256,
+                  "active_recipients": 221,
+                  "assigned_recipients": 221,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 245,
+                  "active_recipients": 209,
+                  "assigned_recipients": 209,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 258,
+                  "active_recipients": 210,
+                  "assigned_recipients": 210,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 161
+              }
+            },
+            "identical_abo_first": {
+              "metrics": {
+                "assigned_units": 839,
+                "unassigned_units": 161,
+                "active_recipient_count": 839,
+                "simulated_utilization_pct": 83.9,
+                "active_recipient_coverage_pct": 100.0,
+                "identical_abo_pct": 95.59,
+                "same_region_assignments": 203,
+                "paediatric_assignments": 166,
+                "average_waiting_months": 56.85,
+                "average_dialysis_months": 57.72
+              },
+              "groups": [
+                {
+                  "dimension": "blood_group",
+                  "group": "A",
+                  "total_recipients": 249,
+                  "active_recipients": 205,
+                  "assigned_recipients": 205,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "B",
+                  "total_recipients": 239,
+                  "active_recipients": 201,
+                  "assigned_recipients": 201,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "AB",
+                  "total_recipients": 264,
+                  "active_recipients": 235,
+                  "assigned_recipients": 235,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "blood_group",
+                  "group": "O",
+                  "total_recipients": 248,
+                  "active_recipients": 198,
+                  "assigned_recipients": 198,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "paediatric",
+                  "total_recipients": 198,
+                  "active_recipients": 166,
+                  "assigned_recipients": 166,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "age_group",
+                  "group": "adult",
+                  "total_recipients": 802,
+                  "active_recipients": 673,
+                  "assigned_recipients": 673,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_1",
+                  "total_recipients": 241,
+                  "active_recipients": 199,
+                  "assigned_recipients": 199,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_2",
+                  "total_recipients": 256,
+                  "active_recipients": 221,
+                  "assigned_recipients": 221,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_3",
+                  "total_recipients": 245,
+                  "active_recipients": 209,
+                  "assigned_recipients": 209,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                },
+                {
+                  "dimension": "region",
+                  "group": "SIM_REGION_4",
+                  "total_recipients": 258,
+                  "active_recipients": 210,
+                  "assigned_recipients": 210,
+                  "unassigned_active_recipients": 0,
+                  "assignment_rate_pct": 100.0
+                }
+              ],
+              "group_gaps_pp": {
+                "blood_group": 0.0,
+                "age_group": 0.0,
+                "region": 0.0
+              },
+              "unassigned_reasons": {
+                "no_research_candidates": 0,
+                "all_candidates_already_assigned": 161
+              }
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "waiting_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 1,
+              "mean": 839,
+              "minimum": 839,
+              "maximum": 839,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 1,
+              "mean": 161,
+              "minimum": 161,
+              "maximum": 161,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 1,
+              "mean": 83.9,
+              "minimum": 83.9,
+              "maximum": 83.9,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 1,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "identical_abo_pct": {
+              "defined_runs": 1,
+              "mean": 92.85,
+              "minimum": 92.85,
+              "maximum": 92.85,
+              "population_sd": 0.0
+            },
+            "average_waiting_months": {
+              "defined_runs": 1,
+              "mean": 56.85,
+              "minimum": 56.85,
+              "maximum": 56.85,
+              "population_sd": 0.0
+            },
+            "average_dialysis_months": {
+              "defined_runs": 1,
+              "mean": 57.72,
+              "minimum": 57.72,
+              "maximum": 57.72,
+              "population_sd": 0.0
+            },
+            "paediatric_assignments": {
+              "defined_runs": 1,
+              "mean": 166,
+              "minimum": 166,
+              "maximum": 166,
+              "population_sd": 0.0
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "age_group": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "region": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            }
+          }
+        },
+        "dialysis_time": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 1,
+              "mean": 839,
+              "minimum": 839,
+              "maximum": 839,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 1,
+              "mean": 161,
+              "minimum": 161,
+              "maximum": 161,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 1,
+              "mean": 83.9,
+              "minimum": 83.9,
+              "maximum": 83.9,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 1,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "identical_abo_pct": {
+              "defined_runs": 1,
+              "mean": 92.61,
+              "minimum": 92.61,
+              "maximum": 92.61,
+              "population_sd": 0.0
+            },
+            "average_waiting_months": {
+              "defined_runs": 1,
+              "mean": 56.85,
+              "minimum": 56.85,
+              "maximum": 56.85,
+              "population_sd": 0.0
+            },
+            "average_dialysis_months": {
+              "defined_runs": 1,
+              "mean": 57.72,
+              "minimum": 57.72,
+              "maximum": 57.72,
+              "population_sd": 0.0
+            },
+            "paediatric_assignments": {
+              "defined_runs": 1,
+              "mean": 166,
+              "minimum": 166,
+              "maximum": 166,
+              "population_sd": 0.0
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "age_group": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "region": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            }
+          }
+        },
+        "identical_abo_first": {
+          "metrics": {
+            "assigned_units": {
+              "defined_runs": 1,
+              "mean": 839,
+              "minimum": 839,
+              "maximum": 839,
+              "population_sd": 0.0
+            },
+            "unassigned_units": {
+              "defined_runs": 1,
+              "mean": 161,
+              "minimum": 161,
+              "maximum": 161,
+              "population_sd": 0.0
+            },
+            "simulated_utilization_pct": {
+              "defined_runs": 1,
+              "mean": 83.9,
+              "minimum": 83.9,
+              "maximum": 83.9,
+              "population_sd": 0.0
+            },
+            "active_recipient_coverage_pct": {
+              "defined_runs": 1,
+              "mean": 100.0,
+              "minimum": 100.0,
+              "maximum": 100.0,
+              "population_sd": 0.0
+            },
+            "identical_abo_pct": {
+              "defined_runs": 1,
+              "mean": 95.59,
+              "minimum": 95.59,
+              "maximum": 95.59,
+              "population_sd": 0.0
+            },
+            "average_waiting_months": {
+              "defined_runs": 1,
+              "mean": 56.85,
+              "minimum": 56.85,
+              "maximum": 56.85,
+              "population_sd": 0.0
+            },
+            "average_dialysis_months": {
+              "defined_runs": 1,
+              "mean": 57.72,
+              "minimum": 57.72,
+              "maximum": 57.72,
+              "population_sd": 0.0
+            },
+            "paediatric_assignments": {
+              "defined_runs": 1,
+              "mean": 166,
+              "minimum": 166,
+              "maximum": 166,
+              "population_sd": 0.0
+            }
+          },
+          "group_gaps_pp": {
+            "blood_group": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "age_group": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            },
+            "region": {
+              "defined_runs": 1,
+              "mean": 0.0,
+              "minimum": 0.0,
+              "maximum": 0.0,
+              "population_sd": 0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "All datasets and distributions are synthetic.",
+    "Each donor record represents one hypothetical kidney unit.",
+    "The strategies are not official Indian allocation policies.",
+    "No clinical eligibility or graft outcomes are established.",
+    "Greedy assignment is not guaranteed to be globally optimal.",
+    "Unassigned units do not represent clinical organ discard.",
+    "Group access differences do not establish clinical fairness.",
+    "The dashboard displays precomputed experiments."
+  ]
+}

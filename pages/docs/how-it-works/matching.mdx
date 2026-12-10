@@ -1,57 +1,137 @@
+
 import { Callout } from 'nextra/components'
 
 # Recipient Matching
 
 ## Why matching matters
 
-Not every patient needs a perfect kidney. Not every patient can afford to wait for one.
+Successful kidney transplantation depends on appropriate donor-recipient compatibility, clinical suitability, recipient eligibility and applicable allocation priorities.
 
-The matching engine dynamically reorders the candidate list for each organ, prioritizing recipients who derive the **greatest survival benefit** from *this specific kidney* — not just whoever has waited longest.
+Match India explores whether risk-aware matching could improve organ utilization while respecting the Indian transplantation framework.
+
+The proposed matching engine investigates potential donor-recipient outcomes. It does not independently determine the legally authorised allocation order.
 
 ## Who benefits from marginal organs?
 
-Different recipients have different risk tolerances:
+Potential benefits and risks differ between individual recipients.
 
 | Recipient Profile | Risk Tolerance | Rationale |
 |-------------------|---------------|-----------|
-| Age 60+, long dialysis history | **High** | Waiting is more dangerous than a marginal kidney |
-| Highly sensitized (high PRA) | **High** | May never get a better offer due to immunological barriers |
-| Young, healthy, first transplant | **Low** | Likely to receive multiple good offers; worth waiting |
-| Rare blood type, remote location | **High** | Few compatible organs reach them |
+| Age 60+, long dialysis history | Individual assessment | Risks associated with continued dialysis and transplantation require evaluation |
+| Highly sensitized (high PRA) | Individual assessment | Immunological barriers may reduce the availability of compatible donors |
+| Young, healthy, first transplant | Individual assessment | Expected graft longevity and individual clinical needs require consideration |
+| Rare blood type, remote location | Individual assessment | Compatibility and geographic access may influence available opportunities |
+
+These profiles are illustrative research categories.
+
+Age, sensitization, blood group or geographic location alone must not determine a patient's suitability for a marginal kidney.
 
 ## How ranking works
 
-For each donor kidney, the system:
+The proposed Indian research workflow separates mandatory policy requirements from experimental optimization.
 
-1. **Filters** for ABO blood type compatibility and basic eligibility
-2. **Preserves** existing priority tiers (medical urgency, pediatric status, waiting time)
-3. **Calculates** a utility score for each candidate based on:
-   - Predicted graft success for this donor-recipient pair
-   - Recipient's waitlist mortality risk
-   - Likelihood of a better offer coming soon
-4. **Reorders** recipients within priority tiers by utility score
+For each deceased donor kidney, the proposed system:
+
+1. **Filters** candidates according to confirmed eligibility and applicable compatibility requirements:
+   - Active waiting-list registration
+   - Clinical transplant eligibility
+   - ABO compatibility
+   - HLA assessment
+   - Appropriate crossmatch results
+   - Applicable geographic allocation restrictions
+
+2. **Preserves** legally applicable allocation priorities:
+   - Approved urgent-list provisions
+   - Applicable paediatric priorities
+   - Multi-organ transplantation provisions
+   - Jurisdiction-specific allocation scoring
+   - Waiting-list seniority
+   - Other mandatory allocation requirements
+
+3. **Calculates** experimental research utility estimates based on:
+   - Estimated donor-recipient compatibility
+   - Predicted transplant outcomes
+   - Potential risks associated with continued waiting
+   - Organ preservation and transportation conditions
+   - Availability of reliable clinical information
+
+4. **Evaluates** experimental matching outcomes without overriding the authorised allocation order.
 
 <Callout>
-No recipient ever loses their priority tier. Reordering happens *within* tiers only. A Status 1A patient always ranks above a standard-status patient.
+The experimental Match algorithm cannot replace mandatory Indian allocation priorities. Any proposed reordering must be explicitly permitted by the applicable policy and independently validated before clinical consideration.
 </Callout>
+
+## Indian allocation considerations
+
+### ABO blood-group compatibility
+
+Blood-group compatibility and policy-specific blood-group preferences are important components of deceased donor kidney allocation.
+
+The applicable allocation policy and authorised transplant team's assessment must be followed.
+
+### HLA and immunological compatibility
+
+Human Leukocyte Antigen (HLA) assessment, antibody screening and crossmatching help evaluate immunological compatibility.
+
+Relevant clinical findings must be interpreted by qualified transplant professionals.
+
+The original project's experimental score does not replace these assessments.
+
+### Waiting-list prioritization
+
+The published NOTTO kidney allocation guidelines describe scoring and priority provisions involving factors such as dialysis duration, certain previous transplant failures, paediatric recipients and previous living donors.
+
+Applicable scoring criteria may differ by jurisdiction and policy version.
+
+Match India does not assume that a single scoring formula applies throughout India.
+
+### Geographic allocation
+
+Geographic allocation requirements may influence the order in which suitable recipients are considered.
+
+Organ preservation, transportation and coordination between authorised transplant centres are relevant considerations.
+
+Geographic location must not be used to introduce arbitrary or unauthorized discrimination.
 
 ## Example
 
-**Donor kidney: viability score 66 (marginal)**
+**Donor kidney: viability score 66 (illustrative marginal organ)**
 
 | Recipient | Age | Dialysis Years | Traditional Rank | ML Rank | Why |
 |-----------|-----|---------------|-----------------|---------|-----|
-| A | 35 | 2 | #1 | #3 | Young, will get better offers soon |
-| B | 62 | 5 | #3 | #1 | High waitlist mortality, benefits most |
-| C | 58 | 4 | #2 | #2 | Highly sensitized, few future offers |
+| A | 35 | 2 | #1 | #3 | Illustrative estimate of future transplant opportunities |
+| B | 62 | 5 | #3 | #1 | Illustrative estimate of benefit from reduced waiting |
+| C | 58 | 4 | #2 | #2 | Illustrative immunological matching considerations |
 
-Recipient B — who would die waiting under the old system — gets the kidney. Recipient A waits a few more weeks and gets a better one.
+This example preserves the original project's synthetic recipient profiles and ranking values.
 
-Both patients are better off.
+It demonstrates an experimental ranking concept rather than an actual Indian allocation decision.
+
+The available information is insufficient to determine which recipient should receive the kidney under Indian clinical practice or allocation policy.
+
+No recipient outcome, survival benefit or future transplant opportunity is guaranteed.
 
 ## Safeguards
 
-- **Maximum position change:** No recipient drops more than 10 positions due to reordering
-- **Equity monitoring:** Allocation outcomes tracked by demographics to prevent systematic bias
-- **Override capability:** Clinicians can always override the algorithmic ranking with documented justification
-- **Transparency:** Full ranking rationale is logged and auditable
+- **Mandatory policy compliance:** Experimental ranking cannot override authorised allocation requirements.
+- **Eligibility verification:** Missing or unconfirmed clinical eligibility must not be treated as confirmed eligibility.
+- **Compatibility assessment:** Experimental scores cannot replace required clinical and immunological assessments.
+- **Equity monitoring:** Research outcomes should be evaluated for potential bias across demographic and geographic groups.
+- **Human oversight:** Final allocation and transplant decisions remain with authorised professionals.
+- **Transparency:** Research estimates, assumptions and ranking explanations should be documented.
+- **Policy versioning:** Applicable jurisdiction, policy source and effective date should be recorded.
+- **Clinical validation:** Indian patient data and independent evaluation are required before considering clinical applications.
+
+## Official references
+
+1. [NOTTO - Published Kidney Allocation Guidelines](https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf). Reference eligibility, allocation priorities and scoring provisions.
+
+2. [NOTTO - Transplant Manual](https://notto.mohfw.gov.in/WriteReadData/Portal/News/848_1_NOTTO_TRANSPLANT_MANUAL-final_version.pdf). Clinical and transplantation coordination reference.
+
+3. [NOTTO - Official website](https://notto.mohfw.gov.in/). Current policies and transplantation resources.
+
+4. [Original Match recipient matching documentation](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/pages/docs/how-it-works/matching.mdx). Source of the preserved illustrative example.
+
+---
+
+**Research disclaimer:** Match India is an educational research prototype. The proposed matching workflow is not an officially approved Indian allocation algorithm. The original Live Demo and Python simulation remain separate from this proposed Indian policy framework.

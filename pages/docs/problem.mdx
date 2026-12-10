@@ -1,56 +1,115 @@
+
 import { Callout } from 'nextra/components'
 
 # The Problem
 
-## Kidneys are being wasted
+## Kidney transplantation challenges in India
 
-Over 100,000 patients are on the U.S. transplant waiting list. More than 6,000 die each year waiting. Yet **20% of recovered kidneys are discarded** — roughly 4,000-5,000 organs annually.
+India's organ transplantation programme has expanded significantly, but access to suitable donor organs remains a major challenge.
 
-These organs are not unusable. They are *marginal* — slightly older donors, minor comorbidities, longer ischemic times — and the current system has no good way to place them.
+In 2025, India recorded **20,138 organ transplants**, compared with 18,911 in 2024. As of 3 March 2026, **89,839 patients were registered on the waiting list for major organs**.
+
+These figures represent all reported organ transplants and major-organ waiting lists, not kidney-specific totals.
+
+The ICMR-INDIAB study reported a weighted prevalence of impaired kidney function of **3.2%** among Indian adults, highlighting the burden of kidney-related health conditions.
 
 ## Why it happens
 
-### Binary thresholds
+### Organ availability and compatibility
 
-Organs are scored using the **Kidney Donor Profile Index (KDPI)**, a 0-100% composite metric. Higher KDPI means lower quality.
+Kidney transplantation depends on the availability of suitable living or deceased donors, recipient eligibility, immunological compatibility and clinical assessment.
+
+India's transplantation ecosystem operates through:
+
+- **NOTTO** — National Organ and Tissue Transplant Organisation
+- **ROTTO** — Regional Organ and Tissue Transplant Organisation
+- **SOTTO** — State Organ and Tissue Transplant Organisation
+- Registered transplant hospitals and authorised transplant teams
 
 <Callout type="warning">
-Organs with KDPI above 85% face discard rates of roughly 60%, even though many could function well in appropriate recipients.
+The original project's KDPI-based discard statistics describe a US-oriented research context. Comparable national kidney discard rates for India have not been established from the sources reviewed. These figures must not be treated as Indian clinical statistics.
 </Callout>
 
-The problem: KDPI is treated as a pass/fail gate. An organ at KDPI 84% gets accepted. One at 86% gets thrown away. The biological difference is minimal.
+Donor age, medical history, organ function and preservation conditions are relevant clinical considerations. However, organ suitability must be determined by authorised transplant professionals.
 
-### Sequential "first-in-line" offers
+### Allocation and coordination challenges
 
-When an organ becomes available, it is offered to recipients one at a time, starting at the top of the match list.
+When a deceased donor kidney becomes available, several factors influence its allocation:
 
-- Recipient #1 declines (organ too old)
-- Recipient #2 declines (center protocol)
-- Recipient #3 declines (surgeon unavailable)
-- ... hours pass, ischemic time increases, quality degrades
-- Eventually the organ is discarded
+- Recipient registration and eligibility
+- ABO blood-group compatibility
+- Immunological assessment and crossmatching
+- Applicable waiting-list priorities
+- Geographic allocation and transportation
+- Organ preservation and cold ischemic time
+- Clinical evaluation by the receiving transplant team
 
-Each decline wastes time and worsens the organ.
+Allocation must follow the applicable national and state-level policies rather than an experimental algorithm alone.
 
-### Center-level risk aversion
+### Healthcare access and reporting limitations
 
-Transplant centers are measured on one-year graft survival. Accepting a marginal organ that fails hurts their metrics. So they decline — even when the organ could help a patient for whom waiting is more dangerous.
+India faces challenges involving:
+
+- Unequal access to transplant facilities
+- Financial barriers to treatment
+- Geographic differences in healthcare infrastructure
+- Availability of deceased donor organs
+- Completeness of national registry reporting
+
+According to the Ministry of Health and Family Welfare, 217 of 804 registered transplant hospitals did not report data to the national registry during 2025.
+
+This limitation must be considered when interpreting national transplantation statistics.
 
 ## The tradeoff nobody sees
 
-For many patients, **waiting is not safe**:
+For patients with advanced kidney disease, prolonged waiting can involve significant challenges:
 
-- Dialysis patients face 15-20% annual mortality
-- Health deteriorates over time, reducing transplant candidacy
-- A marginal kidney today may be better than a perfect kidney that never comes
+- Continued dependence on dialysis
+- Deterioration in health and transplant eligibility
+- Financial and emotional burden
+- Reduced quality of life
+- Difficulty accessing compatible donor organs
 
-Current systems do not model this tradeoff. They optimize for organ quality in isolation, ignoring recipient-specific risk.
+An appropriate transplant may offer substantial benefits for eligible patients. However, the suitability of an organ and the risks of transplantation must be evaluated individually.
+
+Match India explores this tradeoff through educational simulations. It does not make clinical recommendations or determine actual transplant eligibility.
 
 ## What's needed
 
-A system that:
+A research system that:
 
-- Treats organ quality as a **spectrum**, not a binary
-- Matches organ risk to **recipient risk tolerance**
-- Reduces time wasted on sequential declines
-- Keeps all existing fairness and priority protections
+- Explores organ quality as a **spectrum**, rather than relying on a simplified binary threshold
+- Investigates donor-recipient compatibility and potential outcomes
+- Studies opportunities to improve allocation efficiency
+- Respects applicable Indian allocation policies
+- Preserves fairness and patient safety
+- Supports transparency and human oversight
+- Clearly separates verified healthcare data from simulated outcomes
+
+## Indian data and references
+
+| Indicator | Reported value | Reporting period |
+|-----------|---------------|------------------|
+| Total organ transplants | 18,911 | 2024 |
+| Total organ transplants | 20,138 | 2025 |
+| Major-organ waiting list | 89,839 | 3 March 2026 |
+| Impaired kidney function prevalence | 3.2% | ICMR-INDIAB study, published 2025 |
+| Registered hospitals not reporting | 217 of 804 | 2025 |
+| National kidney discard rate | Not verified | Unavailable from reviewed sources |
+| National kidney waiting-list mortality | Not verified | Unavailable from reviewed sources |
+
+### Sources
+
+1. [MoHFW — NOTTO Annual Report 2025-26 release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293718&lang=1&reg=48), published 3 August 2026. National organ transplantation statistics.
+
+2. [MoHFW — Organ transplantation and waiting-list statistics](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237410&lang=1&reg=6), published 10 March 2026. National waiting-list statistics and registry reporting limitations.
+
+3. [ICMR-INDIAB-22 — Prevalence of impaired kidney function in India](https://doi.org/10.25259/IJMR_1027_2025), published 2025. Population-based research involving Indian adults. Impaired kidney function is not equivalent to all stages of chronic kidney disease or transplant eligibility.
+
+4. [NOTTO — Official website](https://notto.mohfw.gov.in/). National transplantation policies, guidelines and programme information.
+
+5. [NOTTO — Deceased donor kidney allocation guidelines](https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf). Published allocation framework, subject to applicable updates and jurisdiction-specific requirements.
+
+---
+
+**Research disclaimer:** Match India is an educational and experimental research prototype. It is not an officially approved organ allocation system, medical device or clinical decision-making tool.

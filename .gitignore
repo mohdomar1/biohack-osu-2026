@@ -35,3 +35,14 @@ Thumbs.db
 # Node.js / Next.js
 .next
 node_modules
+
+# Match India - generated files and local configuration
+*.tsbuildinfo
+.env.*
+!.env.example
+.vercel/
+coverage/
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
