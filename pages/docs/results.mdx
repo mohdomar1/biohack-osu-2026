@@ -1,50 +1,122 @@
+
 import { Callout } from 'nextra/components'
+import IndiaResearchDashboard from '../components/IndiaResearchDashboard'
 
 # Results
 
 <Callout type="info">
-All results are from simulation using synthetic data (5,000 donors, 3,000 recipients). These are modeled projections, not clinical trial outcomes.
+The following results are reported by the original BioHack OSU 2026 project using synthetic data involving 5,000 donors and 3,000 recipients. They are experimental simulation outcomes, not Indian clinical data or clinical trial results. These results have not been independently reproduced or validated using Indian patient data.
 </Callout>
 
 ## Summary
 
 | Metric | Traditional | ML-Optimized | Improvement |
 |--------|------------|-------------|-------------|
-| Overall discard rate | ~22% | ~8% | **-15 to 25%** |
-| Marginal organ discard (KDPI > 85%) | ~60% | ~25% | **-35%** |
-| Graft success rate | 78% | 82% | **+4%** |
-| Organ utilization rate | 78% | 92% | **+14%** |
-| Fairness across priority groups | Baseline | Maintained | **No regression** |
+| Overall discard rate | ~22% | ~8% | **-14 percentage points** |
+| Marginal organ discard (KDPI > 85%) | ~60% | ~25% | **-35 percentage points** |
+| Graft success rate | 78% | 82% | **+4 percentage points** |
+| Organ utilization rate | 78% | 92% | **+14 percentage points** |
+| Fairness across priority groups | Baseline | Reported maintained | **Not independently verified** |
+
+These figures are retained from the original project's reported simulation outcomes. Percentage-point differences have been calculated from the displayed values for clarity.
+
+KDPI is a US-origin donor assessment metric used in the original simulation. It is not presented here as an officially mandated Indian allocation score.
 
 ## Discard Rate Reduction
 
-The biggest impact is on **marginal organs** — kidneys from older donors or those with comorbidities.
+The original Match research investigates whether improved donor-recipient matching could reduce the discard of marginal kidneys.
 
-Under traditional allocation, these are offered sequentially to recipients who don't need them, declined repeatedly, and discarded. Under ML-optimized allocation, they are routed directly to recipients who benefit.
+The experimental approach explores matching organs to compatible recipients based on estimated organ quality, recipient characteristics and potential transplant benefit.
 
-**Projected annual impact (scaled to national data):**
-- 600-1,250 additional kidney transplants per year
-- Each transplant saves ~$100,000/year in avoided dialysis costs
-- Estimated 6,000-12,000 additional life-years annually
+### Relevance to India
+
+Potential applications within the Indian transplantation ecosystem include:
+
+- Improving utilization of suitable deceased donor kidneys.
+- Studying donor-recipient compatibility.
+- Reducing avoidable allocation delays.
+- Improving coordination between transplant centres.
+- Supporting research into organ preservation and transportation.
+
+**Projected annual impact in India:**
+
+- Additional kidney transplants: Not yet established.
+- Reduction in national kidney discard rates: Not yet established.
+- Annual healthcare cost savings: Not yet established.
+- Additional patient life-years: Not yet established.
+
+Reliable Indian projections require representative clinical datasets, validated models and an appropriate baseline for comparison.
 
 ## Graft Success Rate
 
-ML-optimized allocation **maintains or improves** graft success because:
+The original project reports an increase in simulated graft success from 78% to 82%.
 
-- Better donor-recipient matching means organs go to compatible patients
-- Reduced cold ischemic time (faster allocation) preserves organ quality
-- Marginal organs are matched to recipients with appropriate risk profiles, not given to patients who would do better waiting
+The proposed approach investigates whether outcomes could be improved through:
+
+- Better donor-recipient compatibility.
+- Reduced cold ischemic time.
+- Appropriate clinical assessment of marginal organs.
+- Consideration of recipient-specific risks and potential benefits.
+
+These outcomes represent simulation assumptions and model outputs. They do not establish actual improvements in graft survival among Indian transplant recipients.
+
+Clinical validation and independent evaluation would be required before considering real-world applications.
 
 ## Fairness Metrics
 
-Risk-aware allocation does not disadvantage any demographic group:
+An Indian adaptation must evaluate fairness in the context of applicable transplantation policies and healthcare access.
 
-- Transplant rates remain proportional across racial and ethnic groups
-- Highly sensitized recipients receive **more** compatible offers (12-18% increase)
-- No priority tier violations — urgency and waiting time rules are preserved
+Important evaluation dimensions include:
+
+- Waiting-list duration and seniority.
+- Blood-group compatibility.
+- Immunological sensitization.
+- Paediatric recipient protections.
+- Applicable medical urgency provisions.
+- Geographic allocation requirements.
+- Equitable access across regions and socioeconomic groups.
+
+The original project's reported fairness outcomes have not been independently validated for India.
+
+Experimental optimization must never override mandatory allocation priorities, clinical eligibility requirements or applicable legal safeguards.
 
 ## Key Takeaway
 
-The system does not lower the bar. It identifies recipients for whom a marginal kidney is **better than continued waiting** — and ensures that organ reaches them before it expires.
+Match India explores whether risk-aware matching could improve kidney utilization while respecting patient safety and India's transplantation framework.
 
-High-priority, healthy recipients are not harmed. They simply wait a bit longer for organs that better match their profile, while marginal organs go to patients who would otherwise get nothing.
+The preserved Live Demo and original simulation results demonstrate a research concept. They do not establish the clinical effectiveness of the proposed approach in India.
+
+Further research requires:
+
+- Representative Indian donor and recipient datasets.
+- Clinical validation of prediction models.
+- Verification against applicable national and state allocation policies.
+- Independent fairness and safety evaluation.
+- Review by authorised transplantation professionals.
+
+---
+
+## Indian Synthetic Research Results
+
+The following dashboard presents independently executed synthetic
+experiments from the Match India research engine.
+
+These experiments are separate from the original BioHack OSU 2026
+simulation results presented above. They do not use Indian clinical
+patient records and do not implement an approved Indian organ
+allocation policy.
+
+<IndiaResearchDashboard />
+
+---
+
+### Research references
+
+- [Original project — Simulation results](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/pages/docs/results.mdx)
+- [Original project — Full-scale test results](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/FULL_SCALE_TEST_RESULTS.md)
+- [NOTTO — National Organ and Tissue Transplant Organisation](https://notto.mohfw.gov.in/)
+- [Indian healthcare statistics and research references](/docs/problem)
+
+---
+
+**Research disclaimer:** Match India is an educational research prototype. No clinical effectiveness, regulatory approval or real-world allocation performance in India is claimed.

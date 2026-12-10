@@ -4,58 +4,204 @@ import { Callout } from 'nextra/components'
 
 ## System Components
 
-The platform has four layers that run in sequence when a donor organ enters the system.
+Match India preserves the original four-stage experimental research pipeline while adapting its documentation to the Indian transplantation ecosystem.
 
 ```
 Donor Data → Viability Scoring → Recipient Matching → Allocation
 ```
 
+The Python research pipeline and browser-based Live Demo operate independently.
+
 ### 1. Data Ingestion
 
-Accepts donor clinical data and recipient waitlist profiles:
+The original research pipeline uses synthetic donor and recipient information:
 
-- **Donor data** — age, BMI, hypertension, diabetes, smoking, cause of death, serum creatinine, KDPI
-- **Recipient data** — age, EPTS score, blood type, dialysis vintage, urgency status, PRA sensitivity
+- **Donor data** — age, BMI, hypertension, diabetes, smoking, cause of death, serum creatinine and KDPI.
+- **Recipient data** — age, EPTS score, blood type, dialysis duration, urgency status and PRA sensitivity.
 
-All data is validated for completeness and physiological plausibility before entering the pipeline.
+KDPI and EPTS are US-origin research variables retained in the original simulation, not mandatory Indian allocation scores.
+
+The proposed Indian adaptation additionally requires:
+
+- Applicable allocation jurisdiction
+- Confirmed waiting-list registration
+- Clinical eligibility information
+- ABO blood-group compatibility
+- HLA and crossmatch information
+- Applicable allocation priorities
+- Waiting-list seniority
+- Policy version and effective date
+
+Missing clinical information must not be treated as confirmed eligibility.
 
 ### 2. Viability Scoring Engine
 
-An ML model (XGBoost) scores the donor kidney on a **continuous 0-100 scale** instead of a binary accept/reject.
+The original research pipeline explores continuous organ viability assessment using machine learning.
 
-Output includes:
-- Viability score
-- Predicted graft success probability
-- Confidence interval
+The actual Python implementation includes:
 
-See [Viability Scoring](/how-it-works/viability-scoring) for details.
+- Logistic Regression
+- Random Forest Classifier
+- Gradient Boosting Classifier
+
+Although the original documentation describes XGBoost, the inspected Python source implements scikit-learn's GradientBoostingClassifier.
+
+Research outputs include:
+
+- Estimated graft outcome probabilities
+- Model performance metrics
+- Feature importance analysis
+- Calibration assessment
+
+These outputs are not independently validated Indian clinical predictions.
+
+See [Viability Scoring](/docs/how-it-works/viability-scoring) for details.
 
 ### 3. Recipient Matching Engine
 
-Filters compatible recipients, then dynamically reorders them based on who benefits most from *this specific organ*.
+The original Python simulation investigates donor-recipient matching and experimental ranking.
 
-See [Recipient Matching](/how-it-works/matching) for details.
+The proposed Indian research framework considers:
+
+- Confirmed recipient eligibility
+- Blood-group compatibility
+- Immunological assessment
+- Jurisdiction-specific allocation priorities
+- Waiting-list seniority
+- Geographic allocation requirements
+
+Experimental ranking must not override mandatory allocation requirements.
+
+See [Recipient Matching](/docs/how-it-works/matching) for details.
 
 ### 4. Allocation Simulation
 
-Compares two policies side-by-side:
+The original research pipeline compares two experimental strategies:
 
-- **Traditional** — Sequential first-in-line offers based on standard match list
-- **ML-Optimized** — Risk-aware ranking that routes marginal organs to appropriate recipients
+- **Traditional** — Simplified sequential allocation.
+- **ML-Optimized** — Experimental risk-aware matching.
 
-See [Allocation Flow](/how-it-works/allocation-flow) for the step-by-step process.
+Both strategies use synthetic data and neither represents a complete implementation of Indian allocation policy.
+
+The proposed Indian policy-aware simulation should support jurisdiction-specific eligibility and priority configuration.
+
+See [Allocation Flow](/docs/how-it-works/allocation-flow) for details.
 
 <Callout type="info">
-In our simulation, all four stages run on synthetic data generated to match real OPTN distributions. No patient data is used.
+The original Python pipeline uses synthetic data. The browser-based Live Demo independently generates 100 synthetic donors using JavaScript. Neither system currently uses verified Indian patient-level clinical data.
 </Callout>
 
 ## Pipeline Files
 
 | Component | File | Purpose |
 |-----------|------|---------|
-| Data generation | `data_generator.py` | Creates synthetic donor/recipient data |
+| Data generation | `data_generator.py` | Creates synthetic donor and recipient datasets |
 | Feature engineering | `feature_engineering.py` | Processes raw data into model features |
-| Model training | `model_training.py` | Trains XGBoost viability model |
-| Allocation | `allocation_simulator.py` | Runs traditional vs. ML allocation |
-| Evaluation | `evaluation.py` | Generates metrics and visualizations |
-| Orchestrator | `main.py` | Runs the full pipeline end-to-end |
+| Model training | `model_training.py` | Trains and evaluates scikit-learn models |
+| Allocation | `allocation_simulator.py` | Runs original traditional and ML allocation simulations |
+| Evaluation | `evaluation.py` | Generates research metrics and visualizations |
+| Orchestrator | `main.py` | Executes the original Python pipeline |
+
+## Frontend Architecture
+
+| Component | Technology | Purpose |
+|-----------|------------|---------|
+| Web framework | Next.js | Website routing and rendering |
+| Documentation | Nextra | Documentation pages and navigation |
+| UI framework | React | Interactive components |
+| Programming language | TypeScript | Frontend application logic |
+| Styling | CSS Modules | Original component appearance |
+| Documentation content | MDX | Research information and references |
+
+The frontend operates independently of the Python research pipeline.
+
+No live connection to NOTTO, ROTTO, SOTTO or hospital databases is currently implemented.
+
+## Live Demo Architecture
+
+| Component | File | Purpose |
+|-----------|------|---------|
+| Demo component | `pages/components/Demo.tsx` | Original interactive simulation |
+| Demo styling | `pages/components/Demo.module.css` | Original visual presentation |
+| About page | `pages/docs/index.mdx` | Hosts the original demo |
+
+The original donor generation, Traditional and Match modes, allocation logic, counters, charts, animations and table interactions are retained.
+
+The demonstration uses randomly generated synthetic donors and fixed illustrative comparison metrics.
+
+It does not execute the trained Python model.
+
+## Proposed Indian Policy Architecture
+
+```
+Applicable Indian Policy
+          |
+          v
+Eligibility and Compatibility
+          |
+          v
+Policy-Based Prioritisation
+          |
+          v
+Experimental Outcome Analysis
+          |
+          v
+Research Evaluation and Audit
+```
+
+The proposed policy layer should support:
+
+- Jurisdiction-specific policy configuration
+- Versioned allocation rules
+- Source references and effective dates
+- Explicit eligibility constraints
+- Mandatory priority preservation
+- Transparent research explanations
+- Human oversight
+
+This architecture describes planned development, not an already implemented Indian allocation engine.
+
+## Data Sources and Governance
+
+| Source | Purpose |
+|--------|---------|
+| NOTTO | National transplantation statistics and allocation documentation |
+| MoHFW | Official healthcare publications |
+| ROTTO and SOTTO | Regional and state transplantation information |
+| ICMR | Medical and population-based research |
+| Published medical literature | Additional research evidence |
+
+Verified national statistics remain separate from synthetic donor and recipient datasets.
+
+Patient-level clinical data must not be collected or processed without appropriate authorization, ethical review and data protection safeguards.
+
+## Implementation Status
+
+| Component | Status |
+|-----------|--------|
+| Original frontend | Retained |
+| Original Live Demo | Retained |
+| Original Python pipeline | Retained |
+| Indian healthcare documentation | Adaptation in progress |
+| Indian policy configuration engine | Proposed |
+| Indian clinical dataset integration | Not implemented |
+| Live hospital or registry integration | Not implemented |
+| Indian clinical model validation | Not performed |
+
+## References
+
+1. [Original project repository](https://github.com/KULDUDECS50/biohack-osu-2026)
+
+2. [Original model training implementation](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/model_training.py)
+
+3. [Original allocation simulator](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/allocation_simulator.py)
+
+4. [NOTTO - Official website](https://notto.mohfw.gov.in/)
+
+5. [NOTTO - Published Kidney Allocation Guidelines](https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf)
+
+6. [Indian healthcare statistics and research references](/docs/problem)
+
+---
+
+**Research disclaimer:** Match India is an educational research prototype. Its experimental models and proposed Indian policy components are not approved clinical organ allocation systems.

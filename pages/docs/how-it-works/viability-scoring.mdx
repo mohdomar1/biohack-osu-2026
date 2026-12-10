@@ -1,30 +1,41 @@
+
 import { Callout } from 'nextra/components'
 
 # Viability Scoring
 
 ## The core idea
 
-Instead of classifying kidneys as "good" or "bad," the model outputs a **continuous viability score from 0 to 100** — capturing the full spectrum of organ quality.
+Instead of classifying kidneys using a simplified binary threshold, the original Match research prototype explores a **continuous viability score from 0 to 100**.
 
-This score predicts graft success probability and enables nuanced matching rather than hard cutoffs.
+Match India retains this experimental concept while distinguishing it from the official Indian kidney allocation framework.
+
+The score is not a clinically validated probability of graft survival and must not independently determine organ acceptance, rejection or recipient eligibility.
 
 ## Input Features
 
-The model uses these donor characteristics:
+The original project's model documentation identifies these donor characteristics:
 
 | Feature | Type | Why It Matters |
 |---------|------|----------------|
-| Age | Numeric | Primary predictor of graft longevity |
-| BMI | Numeric | Organ size and functional reserve |
-| Hypertension | Binary | Vascular disease indicator |
-| Diabetes | Binary | Microvascular damage risk |
-| Smoking history | Binary | Cardiovascular and organ quality |
-| Cause of death | Categorical | Ischemic injury burden |
-| Serum creatinine | Numeric | Direct kidney function measure |
-| KDPI | Numeric | Composite donor quality index |
-| Cold ischemic time | Numeric | Preservation duration impact |
+| Age | Numeric | Potential association with graft longevity |
+| BMI | Numeric | Donor body composition and clinical assessment |
+| Hypertension | Binary | Relevant cardiovascular and renal history |
+| Diabetes | Binary | Potential metabolic and vascular complications |
+| Smoking history | Binary | Relevant cardiovascular and medical history |
+| Cause of death | Categorical | Relevant donor clinical circumstances |
+| Serum creatinine | Numeric | Laboratory marker used in renal function assessment |
+| KDPI | Numeric | US-origin composite donor risk metric retained for simulation |
+| Cold ischemic time | Numeric | Duration of cold organ preservation |
+
+These features are retained from the original research documentation.
+
+Their clinical relevance and predictive performance must be independently evaluated using representative Indian datasets.
+
+KDPI is not assumed to be an officially mandated Indian kidney allocation score.
 
 ## Score Interpretation
+
+The following table preserves the original project's illustrative score categories and associated survival estimates.
 
 | Score Range | Quality | One-Year Graft Survival |
 |-------------|---------|------------------------|
@@ -33,43 +44,102 @@ The model uses these donor characteristics:
 | 50-69 | Marginal | ~70% |
 | Below 50 | High risk | Below 70% |
 
+These categories and survival estimates are original research assumptions, not independently validated Indian clinical outcomes.
+
+They must not be interpreted as calibrated survival probabilities or clinical acceptance thresholds.
+
 <Callout type="warning">
-A score of 65 is not "unacceptable." It means the kidney has elevated risk that may be appropriate for certain recipients — especially those for whom waiting is more dangerous.
+A viability score of 65, or any other numerical score, is insufficient to determine whether a kidney is suitable for transplantation. Organ acceptance requires authorised clinical assessment, donor-recipient compatibility evaluation and compliance with applicable allocation policies.
 </Callout>
 
 ## Example
 
 **62-year-old donor, controlled hypertension, no diabetes, creatinine 1.3 mg/dL, KDPI 75%**
 
-- **Viability score: 68** (marginal range)
-- Predicted graft success: 79% for medium-risk recipients
-- Under traditional rules: likely declined by multiple centers, high discard risk
-- Under ML allocation: routed to an older recipient with 5+ years on dialysis who benefits significantly
+- **Viability score: 68** (original illustrative marginal range)
+- Illustrative graft success estimate: 79% for medium-risk recipients
+- Traditional simulation: explores the potential for repeated organ declines
+- Experimental Match simulation: explores alternative donor-recipient matching
+
+This example preserves the original project's illustrative donor characteristics and numerical estimates.
+
+The score and predicted outcome have not been independently reproduced or clinically validated for Indian transplant recipients.
+
+The available information is insufficient to recommend organ acceptance, rejection or allocation to a particular recipient.
 
 ## Model Details
 
-**Algorithm:** XGBoost (gradient-boosted decision trees)
+**Algorithm implemented in the original Python source:** Scikit-learn GradientBoostingClassifier.
 
-**Why XGBoost:**
-- Strong performance on tabular clinical data
-- Handles missing values natively
-- Feature importance is interpretable
-- Proven in clinical risk prediction
+The original documentation describes XGBoost, but the inspected model training source implements Logistic Regression, Random Forest and scikit-learn Gradient Boosting classifiers.
 
-**Training:**
+**Why gradient-boosted decision trees are considered for research:**
+
+- Ability to model nonlinear relationships in tabular datasets
+- Potential to capture interactions between multiple features
+- Availability of feature-importance and model explanation techniques
+- Suitability for experimental comparison with simpler statistical models
+
+**Training described by the original project:**
+
 - Five-fold cross-validation on synthetic data
-- Trained on donor features with graft outcome as target
-- C-statistic: 0.74 (good discrimination for clinical models)
+- Donor characteristics used as model inputs
+- Graft outcomes used as the prediction target
+- Originally reported C-statistic: 0.74
 
-**Key design choice:** We prioritize interpretability over marginal accuracy gains. Clinicians need to understand *why* a score is what it is, not just trust a number.
+These training details and performance metrics are retained as original documentation claims.
+
+The actual model implementation, validation procedure and reported metrics require independent reproduction and verification.
+
+Performance on synthetic data does not demonstrate clinical accuracy or generalizability to Indian patient populations.
+
+**Key design choice:** Interpretability, transparency and uncertainty reporting are essential for responsible healthcare research.
 
 ## No Hard Cutoffs
 
-Traditional KDPI creates a cliff effect:
+The original project uses an illustrative KDPI threshold example:
 
-- KDPI 84% → accepted
-- KDPI 86% → discarded
+- KDPI 84%: accepted in the simplified traditional example
+- KDPI 86%: discarded in the simplified traditional example
 
-The viability model produces **smooth gradients**. Small changes in donor characteristics produce small changes in score — no arbitrary cliffs.
+This example demonstrates a potential limitation of simplified threshold-based simulations.
 
-Centers can set their own acceptable score ranges based on their patient population and expertise, rather than following national binary cutoffs.
+It does not describe a universal clinical acceptance rule in either India or the United States.
+
+The continuous viability score is intended to explore more detailed organ assessment.
+
+However, gradient-boosted decision trees do not necessarily produce smooth changes in every prediction.
+
+Experimental scores must not override mandatory eligibility criteria, immunological compatibility requirements or applicable Indian allocation priorities.
+
+## Indian validation requirements
+
+Before considering any clinical application in India, a research model would require:
+
+- Representative Indian donor and recipient datasets
+- Appropriate ethical approvals and data governance
+- Verification of clinical outcome definitions
+- Independent external validation
+- Calibration of predicted outcome probabilities
+- Evaluation across transplant centres and geographic regions
+- Fairness and subgroup performance assessment
+- Monitoring of missing data and prediction uncertainty
+- Review by qualified transplantation professionals
+
+The current prototype does not claim that these requirements have been completed.
+
+## Official references
+
+1. [NOTTO - Published Kidney Allocation Guidelines](https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf). Reference allocation requirements and prioritisation provisions.
+
+2. [NOTTO - Transplant Manual](https://notto.mohfw.gov.in/WriteReadData/Portal/News/848_1_NOTTO_TRANSPLANT_MANUAL-final_version.pdf). Reference transplantation practices and clinical coordination.
+
+3. [Original Match viability scoring documentation](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/pages/docs/how-it-works/viability-scoring.mdx). Source of the preserved illustrative scores, example and reported model details.
+
+4. [Original project model training implementation](https://github.com/KULDUDECS50/biohack-osu-2026/blob/main/model_training.py). Reference implementation for subsequent technical verification.
+
+5. [Indian healthcare statistics and research references](/docs/problem).
+
+---
+
+**Research disclaimer:** Match India is an educational research prototype. Its experimental viability scores are not approved Indian allocation scores, validated clinical predictions or medical recommendations. The original Live Demo remains unchanged.

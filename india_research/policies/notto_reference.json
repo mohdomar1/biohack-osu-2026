@@ -1,0 +1,39 @@
+{
+  "policy_id": "notto_reference_research_v1",
+  "name": "NOTTO Reference Research Configuration",
+  "country": "India",
+  "configuration_version": "0.1.0",
+  "official_policy_version": null,
+  "official_effective_date": null,
+  "jurisdiction": "Reference only",
+  "research_only": true,
+  "clinical_use_allowed": false,
+  "clinical_validation_completed": false,
+  "current_applicability_verified": false,
+  "allocation_enabled": false,
+  "sources": [
+    {
+      "organisation": "NOTTO",
+      "title": "Allocation Criteria for Deceased Donor Kidney Transplant",
+      "url": "https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf"
+    },
+    {
+      "organisation": "NOTTO",
+      "title": "Transplant Manual",
+      "url": "https://notto.mohfw.gov.in/WriteReadData/Portal/News/848_1_NOTTO_TRANSPLANT_MANUAL-final_version.pdf"
+    }
+  ],
+  "verification": {
+    "published_reference_identified": true,
+    "complete_policy_review": false,
+    "jurisdiction_specific_review": false,
+    "clinical_expert_review": false
+  },
+  "limitations": [
+    "Reference configuration only.",
+    "Not a nationwide operational allocation policy.",
+    "Applicable policy version and jurisdiction require verification.",
+    "No real patient data may be submitted.",
+    "Not intended for clinical decision-making."
+  ]
+}

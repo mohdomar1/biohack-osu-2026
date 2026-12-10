@@ -1,43 +1,202 @@
 # Project Structure
 
+```text
+biohack-osu-2026/
+|-- pages/
+|   |-- components/
+|   |   |-- Demo.tsx
+|   |   |-- Demo.module.css
+|   |   |-- IndiaResearchDashboard.tsx
+|   |   `-- IndiaResearchDashboard.module.css
+|   |-- docs/
+|   |   |-- how-it-works/
+|   |   |-- project/
+|   |   |-- index.mdx
+|   |   |-- problem.mdx
+|   |   |-- results.mdx
+|   |   |-- ethics.mdx
+|   |   `-- future-work.mdx
+|   |-- global.css
+|   |-- landing.module.css
+|   |-- _app.tsx
+|   |-- _meta.tsx
+|   `-- index.tsx
+|
+|-- india_research/
+|   |-- policies/
+|   |   `-- notto_reference.json
+|   |-- tests/
+|   |   |-- test_policy_engine.py
+|   |   |-- test_synthetic_data.py
+|   |   |-- test_compatibility.py
+|   |   |-- test_matching.py
+|   |   |-- test_simulation.py
+|   |   `-- test_evaluation.py
+|   |-- __init__.py
+|   |-- policy_engine.py
+|   |-- synthetic_data.py
+|   |-- compatibility.py
+|   |-- matching.py
+|   |-- simulation.py
+|   |-- evaluation.py
+|   `-- export_web_data.py
+|
+|-- research_data/
+|   `-- india-results.json
+|
+|-- data/
+|   |-- raw/
+|   |-- processed/
+|   `-- india_research/
+|
+|-- models/
+|-- outputs/
+|   |-- plots/
+|   `-- reports/
+|
+|-- data_generator.py
+|-- feature_engineering.py
+|-- model_training.py
+|-- allocation_simulator.py
+|-- evaluation.py
+|-- main.py
+|-- requirements.txt
+|-- package.json
+|-- pnpm-lock.yaml
+|-- next.config.mjs
+|-- tsconfig.json
+|-- theme.config.tsx
+|-- LICENSE
+`-- README.md
 ```
-BioHack/
-├── data/
-│   ├── raw/                  # Raw synthetic data
-│   └── processed/            # Processed features
-├── models/                   # Trained ML models
-├── outputs/
-│   ├── plots/               # Visualization outputs
-│   └── reports/             # Evaluation reports
-├── data_generator.py        # Synthetic data generation
-├── feature_engineering.py   # Feature processing pipeline
-├── model_training.py        # ML model training
-├── allocation_simulator.py  # Allocation policy simulation
-├── evaluation.py            # Performance evaluation
-├── main.py                  # Main pipeline orchestrator
-├── requirements.txt         # Project dependencies
-└── README.md
-```
+
+This is a simplified project structure. Generated data
+and output directories may be absent in a fresh clone.
 
 ## File Descriptions
 
-### Pipeline Scripts
+### Original Pipeline Scripts
 
 | File | What it does |
 |------|-------------|
-| `data_generator.py` | Generates synthetic donor and recipient records matching real OPTN distributions |
-| `feature_engineering.py` | Cleans raw data, creates interaction features, normalizes values |
-| `model_training.py` | Trains XGBoost viability model with cross-validation and tuning |
-| `allocation_simulator.py` | Runs side-by-side comparison of traditional vs. ML-optimized allocation |
-| `evaluation.py` | Calculates metrics, generates plots, and writes evaluation reports |
-| `main.py` | Orchestrates the full pipeline from data generation through evaluation |
+| `data_generator.py` | Generates artificial donor, recipient and matching records |
+| `feature_engineering.py` | Processes synthetic features and prepares training datasets |
+| `model_training.py` | Trains and evaluates scikit-learn classification models |
+| `allocation_simulator.py` | Compares original traditional and ML-based simulation strategies |
+| `evaluation.py` | Calculates original simulation metrics and creates reports |
+| `main.py` | Orchestrates the inherited research pipeline |
+
+These original Python scripts remain separate from the
+Indian research package.
+
+They do not implement verified Indian clinical allocation policies.
+
+### Indian Research Modules
+
+| File | What it does |
+|------|-------------|
+| `policy_engine.py` | Validates research-only policy configuration and calculates fingerprints |
+| `synthetic_data.py` | Generates and validates reproducible artificial records |
+| `compatibility.py` | Performs experimental ABO and active waiting-list screening |
+| `matching.py` | Ranks synthetic candidates using three experimental strategies |
+| `simulation.py` | Assigns hypothetical units without duplicate recipients |
+| `evaluation.py` | Calculates performance and group-access metrics across seeds |
+| `export_web_data.py` | Verifies source reports and exports curated website JSON |
+| `policies/notto_reference.json` | Stores an unverified research reference configuration |
+| `tests/` | Contains automated research module tests |
+
+The policy reference configuration does not enable
+operational allocation.
+
+### Website Components
+
+| File | What it does |
+|------|-------------|
+| `Demo.tsx` | Original interactive Live Demo |
+| `Demo.module.css` | Original Live Demo styling |
+| `IndiaResearchDashboard.tsx` | New interactive Indian research dashboard |
+| `IndiaResearchDashboard.module.css` | Scoped responsive dashboard styling |
+| `research_data/india-results.json` | Curated aggregate synthetic research dataset |
+| `pages/docs/` | Website documentation and research references |
+| `theme.config.tsx` | Documentation theme configuration |
+| `next.config.mjs` | Next.js and Nextra configuration |
+
+The original Live Demo source and stylesheet have been
+preserved byte-for-byte against their recorded baselines.
 
 ### Data Directories
 
 | Directory | Contents |
 |-----------|----------|
-| `data/raw/` | Generated donor and recipient CSVs before processing |
-| `data/processed/` | Engineered features ready for model training |
-| `models/` | Serialized trained XGBoost models |
-| `outputs/plots/` | Discard rate charts, ROC curves, fairness distributions |
-| `outputs/reports/` | Text and JSON evaluation summaries |
+| `data/raw/` | Original generated synthetic records |
+| `data/processed/` | Original engineered feature datasets |
+| `data/india_research/` | Indian synthetic datasets and evaluation reports |
+| `models/` | Original serialized machine learning models |
+| `outputs/plots/` | Original evaluation visualizations |
+| `outputs/reports/` | Original simulation reports |
+| `research_data/` | Curated aggregate website data |
+
+Generated research outputs are excluded from normal
+Git tracking.
+
+The curated website dataset is intended for version
+control so the deployed website can display results
+without executing Python.
+
+Some inherited artifacts may already be tracked
+in the original Git history.
+
+## Research Data Flow
+
+```text
+Research policy configuration
+             |
+             v
+Synthetic data generation
+             |
+             v
+Experimental compatibility screening
+             |
+             v
+Recipient ranking
+             |
+             v
+Synthetic assignment simulation
+             |
+             v
+Evaluation and group-access metrics
+             |
+             v
+Verified JSON and CSV reports
+             |
+             v
+Curated website JSON
+             |
+             v
+Indian Research Dashboard
+```
+
+The website integration displays precomputed experiments.
+
+No actual transplant assignments or clinical
+recommendations are generated.
+
+## Automated Tests
+
+| Module | Tests |
+|--------|------:|
+| Policy configuration | 25 |
+| Synthetic data generation | 30 |
+| Compatibility screening | 25 |
+| Experimental matching | 30 |
+| Simulation | 35 |
+| Evaluation | 31 |
+| Total | 176 |
+
+All 176 tests passed during local development.
+
+---
+
+Original project: [BioHack OSU 2026 — Match](https://github.com/KULDUDECS50/biohack-osu-2026).
+
+The existing Git history and original MIT license are retained.

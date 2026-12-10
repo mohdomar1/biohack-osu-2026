@@ -9,70 +9,252 @@ import { Steps, Callout } from 'nextra/components'
 ### Clone the repository
 
 ```bash
-git clone <repo-url>
-cd BioHack
+git clone https://github.com/mohdomar1/biohack-osu-2026.git
+cd biohack-osu-2026
 ```
 
-### Create virtual environment
+Select the branch containing the Indian adaptation.
+
+The original upstream repository is available
+[here](https://github.com/KULDUDECS50/biohack-osu-2026).
+
+### Install website dependencies
+
+Install Node.js and pnpm before proceeding.
+
+```bash
+pnpm install --frozen-lockfile
+```
+
+### Start the website
+
+```bash
+pnpm dev
+```
+
+Open the local website:
+
+- [About and Live Demo](http://localhost:3000/docs)
+- [Research Results](http://localhost:3000/docs/results)
+
+Use the port displayed by Next.js if it differs from 3000.
+
+### Create a Python virtual environment
 
 ```bash
 python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
 ```
 
-### Install dependencies
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Linux or macOS:
 
 ```bash
-pip install -r requirements.txt
+source venv/bin/activate
+```
+
+### Install optional original pipeline dependencies
+
+The Indian research package uses the Python standard library.
+
+Install the inherited additional dependencies only when
+running the original machine learning pipeline.
+
+```bash
+python -m pip install -r requirements.txt
 ```
 
 </Steps>
 
+<Callout type="info">
+The website uses an included aggregate JSON dataset.
+Python is not required to start the frontend or view
+the existing Indian Research Dashboard.
+</Callout>
+
 ## Running the Pipeline
 
-### Full pipeline (recommended)
+Run Python commands from the repository root.
 
-Run everything end-to-end:
+### Inspect research policy configuration
+
+```bash
+python -m india_research.policy_engine
+```
+
+The reference policy configuration is research-only.
+Official applicability and clinical validation remain unverified.
+
+### Generate synthetic data
+
+```bash
+python -m india_research.synthetic_data --n-donors 100 --n-recipients 200 --seed 42
+```
+
+The generator uses artificial records and reproducible
+random seeds.
+
+### Experimental recipient matching
+
+```bash
+python -m india_research.matching --strategy waiting_time --n-donors 100 --n-recipients 200 --seed 42
+```
+
+Available experimental strategies:
+
+| Strategy | Description |
+|----------|-------------|
+| `waiting_time` | Longer waiting duration first |
+| `dialysis_time` | Longer dialysis duration first |
+| `identical_abo_first` | Identical ABO followed by waiting duration |
+
+### Run assignment simulation
+
+```bash
+python -m india_research.simulation --strategy all --n-donors 100 --n-recipients 200 --seed 42
+```
+
+This compares the three experimental strategies.
+
+It does not execute actual clinical allocations.
+
+### Multi-seed evaluation
+
+```bash
+python -m india_research.evaluation --n-donors 100 --n-recipients 200 --seeds 42 43 44 --output-dir data/india_research/example_evaluation
+```
+
+The output directory must not already exist.
+
+Evaluation calculates simulated utilization,
+active recipient coverage, group-access rates
+and other descriptive research metrics.
+
+### Reproduce the designated experiments
+
+Use fresh output directories.
+
+```bash
+python -m india_research.evaluation --n-donors 100 --n-recipients 200 --seeds 42 43 44 --output-dir data/india_research/evaluation_100x200
+
+python -m india_research.evaluation --n-donors 200 --n-recipients 120 --seeds 42 43 44 --output-dir data/india_research/evaluation_200x120
+
+python -m india_research.evaluation --n-donors 500 --n-recipients 1000 --seeds 42 43 44 --output-dir data/india_research/stress_500x1000
+
+python -m india_research.evaluation --n-donors 1000 --n-recipients 1000 --seeds 42 --output-dir data/india_research/stress_1000x1000
+```
+
+These four experiment configurations correspond to the
+precomputed research scenarios displayed on the website.
+
+### Website data export
+
+```bash
+python -m india_research.export_web_data
+```
+
+The exporter requires the four designated evaluation
+reports and matching recorded SHA256 fingerprints.
+
+It refuses to overwrite the existing website JSON.
+
+A fresh clone already contains the intended curated
+website dataset, so exporting is not needed for normal
+website use.
+
+Review regenerated reports and their fingerprints
+before deliberately replacing the published dataset.
+
+### Original machine learning pipeline
+
+The inherited pipeline remains available separately.
+
+Its original full-pipeline command is:
 
 ```bash
 python main.py --n-donors 5000 --n-recipients 3000
 ```
 
-This generates data, trains the model, runs both allocation strategies, and outputs evaluation metrics and plots.
-
-### Step by step
-
-Run each component individually:
+The original individual components are:
 
 ```bash
-# 1. Generate synthetic data
-python data_generator.py --n-donors 5000 --n-recipients 3000
-
-# 2. Engineer features
+python data_generator.py
 python feature_engineering.py
-
-# 3. Train model
 python model_training.py
-
-# 4. Run allocation simulation
 python allocation_simulator.py
-
-# 5. Generate evaluation report
 python evaluation.py
 ```
 
-## Outputs
+<Callout type="warning">
+Run the inherited pipeline in an isolated workspace to
+avoid replacing existing datasets, serialized models
+or evaluation outputs. Its original full-size command
+has not been independently verified as part of the
+Indian research engine tests.
+</Callout>
 
-After running the pipeline, you'll find:
+## Outputs
 
 | Output | Location | Description |
 |--------|----------|-------------|
-| Trained model | `models/` | Serialized XGBoost model file |
-| Discard rate chart | `outputs/plots/` | Traditional vs. ML discard comparison |
-| ROC curve | `outputs/plots/` | Model discrimination performance |
-| Fairness plots | `outputs/plots/` | Distribution across priority groups |
-| Metrics report | `outputs/reports/` | Full evaluation summary (JSON + text) |
+| Synthetic datasets | `data/india_research/` | Artificial donor and recipient records |
+| Evaluation JSON | `data/india_research/` | Complete synthetic experiment results |
+| Strategy metrics CSV | Evaluation output directory | Strategy performance metrics |
+| Group metrics CSV | Evaluation output directory | Group-specific assignment counts and rates |
+| Unassigned reasons CSV | Evaluation output directory | Reasons for unassigned synthetic units |
+| Website JSON | `research_data/india-results.json` | Curated dashboard results |
+| Original trained models | `models/` | Inherited pipeline model artifacts |
+| Original plots | `outputs/plots/` | Inherited evaluation charts |
+| Original reports | `outputs/reports/` | Inherited simulation reports |
+
+## Testing
+
+### Run automated Python tests
+
+```bash
+python -m unittest discover -s india_research/tests -p "test_*.py" -v
+```
+
+All 176 automated tests passed during local development.
+
+### Validate TypeScript
+
+```bash
+pnpm exec tsc --noEmit --incremental false
+```
+
+### Production build
+
+```bash
+pnpm build
+pnpm start
+```
+
+Open the local production website using the address
+displayed in the terminal.
+
+## Research Dashboard
+
+Open the [Results page](/docs/results) to explore:
+
+- Four experimental scenarios.
+- Aggregate results and individual seeds.
+- Three experimental assignment strategies.
+- Simulated utilization and recipient coverage.
+- Blood-group, age-group and fictional regional metrics.
+- Assignment-rate gaps.
+- Research provenance and limitations.
+
+The dashboard displays precomputed research results
+and does not execute clinical allocation.
 
 <Callout>
-The default parameters (5,000 donors, 3,000 recipients) balance statistical significance with reasonable runtime. Increase for more robust results; decrease for faster iteration.
+Match India is an educational research prototype using
+artificial datasets. It is not approved for clinical
+decision-making, patient prioritization or operational
+organ allocation in India.
 </Callout>

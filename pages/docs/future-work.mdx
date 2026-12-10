@@ -6,55 +6,131 @@ import { Callout } from 'nextra/components'
 
 | Limitation | Impact | Path Forward |
 |------------|--------|-------------|
-| Synthetic data only | Model accuracy unvalidated on real outcomes | Partner with OPTN/UNOS for de-identified data |
-| Model uncertainty | Predictions have confidence ranges, not guarantees | Ensemble methods and calibration monitoring |
-| No geographic logistics | Transport time and OR scheduling not modeled | Integrate real-time logistics data |
-| Single organ type | Only kidneys are modeled | Extend to liver, heart, lung |
-| Static recipient data | Health changes between listing and offer not captured | Real-time EHR integration |
-| Regulatory approval | Not cleared for clinical use | FDA pathway evaluation needed |
+| Synthetic data only | Model accuracy remains unvalidated on Indian clinical outcomes | Seek authorised access to appropriate Indian transplant datasets |
+| Model uncertainty | Experimental predictions are not guaranteed clinical outcomes | Evaluate calibration, uncertainty and external validity |
+| No geographic logistics | Actual transportation and operating theatre constraints are not modelled | Research Indian organ transportation and preservation logistics |
+| Single organ type | The original research pipeline focuses on kidneys | Evaluate future organ-specific extensions |
+| Static recipient data | Changes in recipient health and eligibility are not captured dynamically | Explore authorised clinical information integration |
+| Regulatory approval | The prototype is not approved for clinical use | Evaluate applicable Indian legal, ethical and regulatory requirements |
 
 ## Planned Enhancements
 
 ### Near-term (next iteration)
 
-- **Real OPTN/UNOS data** — Train on actual transplant outcomes (with appropriate permissions and IRB approval)
-- **HLA compatibility matching** — Add immunological compatibility as a matching feature
-- **Geographic constraints** — Model transport logistics and ischemic time impact
-- **Multi-objective optimization** — Formally balance fairness, efficiency, and outcomes
+- **Indian transplant datasets** — Explore access to representative, appropriately authorised and de-identified donor and recipient datasets from Indian transplant institutions and research collaborations.
+- **HLA compatibility matching** — Investigate immunological compatibility using appropriate clinical assessment and crossmatch information.
+- **Geographic constraints** — Model transportation logistics, organ preservation conditions and cold ischemic time.
+- **Multi-objective optimization** — Evaluate potential improvements in efficiency and outcomes without overriding mandatory allocation priorities.
+- **Indian policy engine** — Develop a separate jurisdiction-specific allocation research module with versioned rules and source references.
+- **Reproducible research** — Introduce deterministic simulation seeds, documented assumptions and automated tests.
 
 ### Medium-term
 
-- **Dynamic waitlist updates** — Reflect recipient health changes in real-time
-- **Machine perfusion integration** — Use real-time organ perfusion data for viability scoring
-- **Multi-organ support** — Extend models to liver, heart, and lung allocation
-- **Temporal dynamics** — Model organ degradation over time and recipient health trajectories
+- **Dynamic waitlist updates** — Explore authorised mechanisms for representing changes in recipient eligibility and clinical readiness.
+- **Machine perfusion integration** — Investigate whether appropriate organ perfusion measurements improve experimental viability assessment.
+- **Multi-organ support** — Evaluate future research extensions to liver, heart and lung transplantation using organ-specific clinical requirements.
+- **Temporal dynamics** — Model changes in organ preservation conditions and recipient health over time.
+- **State-specific policy support** — Research differences in deceased donor kidney allocation procedures across Indian jurisdictions.
+- **Regional logistics modelling** — Explore transportation and coordination scenarios across transplant hospitals and regional allocation networks.
 
 ### Long-term
 
-- **Biomarker integration** — Cell-free DNA, proteomics for better viability assessment
-- **Clinical trials** — Prospective validation in controlled settings
-- **National deployment** — Integration with existing OPTN infrastructure as middleware
-- **International adaptation** — Customize for Eurotransplant, NHS, and other systems
+- **Biomarker integration** — Investigate emerging biomarkers, including cell-free DNA and proteomics, subject to clinical evidence and appropriate research approval.
+- **Clinical research** — Conduct independent retrospective and prospective validation with qualified transplantation professionals.
+- **Potential institutional integration** — Explore authorised integration with applicable hospital and organ allocation infrastructure only after satisfying relevant requirements.
+- **National-scale research evaluation** — Assess generalizability across diverse Indian transplant centres and patient populations.
+- **International adaptation** — Explore jurisdiction-specific research configurations without assuming that allocation rules are interchangeable between countries.
+
+No partnership, registry access, clinical trial approval or government integration is currently claimed.
 
 ## Validation Roadmap
 
 <Callout>
-No system like this should be deployed without rigorous prospective validation.
+Match India must not be used for real-world clinical decision-making without appropriate scientific validation, ethical review, applicable regulatory assessment and authorisation.
 </Callout>
 
-1. **Retrospective study** — Validate model on historical SRTR data
-2. **Single-center pilot** — Observational study at one transplant center
-3. **Multi-center trial** — Prospective comparison across diverse centers
-4. **Randomized controlled trial** — Cluster-randomized comparison of allocation strategies
-5. **Phased national rollout** — With continuous monitoring and equity auditing
+1. **Retrospective study** — Evaluate experimental models using appropriately authorised historical Indian transplant outcome datasets.
+2. **Single-centre observational study** — Investigate model behaviour in a controlled research environment without affecting actual allocation decisions.
+3. **Multi-centre validation** — Evaluate generalizability across diverse Indian transplant centres and patient populations.
+4. **Prospective controlled evaluation** — Consider ethically and methodologically appropriate research designs, subject to relevant approvals.
+5. **Conditional phased implementation** — Consider deployment only after satisfactory clinical validation, applicable regulatory assessment and authorisation, with continuous safety and fairness monitoring.
+
+These stages describe a proposed research roadmap. They are not completed clinical studies or guaranteed deployment milestones.
 
 ## What this project demonstrates
 
-Even with synthetic data, this simulation shows that:
+The current prototype demonstrates:
 
-- Continuous viability scoring outperforms binary thresholds
-- Risk-aware matching can reduce discard rates by 15-25%
-- Fairness can be maintained while improving efficiency
-- The approach is technically feasible and clinically interpretable
+- An interactive educational simulation of kidney allocation concepts.
+- Continuous experimental organ viability scoring.
+- A comparison between original traditional and ML-optimized simulation approaches.
+- The use of synthetic donor and recipient information for computational research.
+- An Indian-context transplantation documentation framework.
+- A proposed architecture for policy-aware allocation research.
 
-The next step is validation on real data with clinical partners.
+The original project's reported performance improvements remain experimental and have not been independently reproduced or clinically validated for India.
+
+The prototype does not establish that continuous viability scoring improves actual graft survival, reduces Indian kidney discard rates or guarantees allocation fairness.
+
+## Indian Research Priorities
+
+| Research Priority | Objective | Current Status |
+|-------------------|-----------|----------------|
+| Indian allocation policy engine | Represent jurisdiction-specific allocation requirements | Proposed |
+| Indian synthetic data adaptation | Develop documented and reproducible research scenarios | Pending |
+| Indian clinical datasets | Evaluate models using representative clinical outcomes | Not available to this prototype |
+| Allocation fairness | Evaluate mandatory priorities and potential disparities | Requires validation |
+| Organ transportation | Model preservation and transportation constraints | Proposed |
+| Clinical validation | Assess real-world safety and predictive performance | Not performed |
+
+## Potential Research Stakeholders
+
+Future research may benefit from collaboration with:
+
+- National Organ and Tissue Transplant Organisation (NOTTO)
+- Regional Organ and Tissue Transplant Organisations (ROTTO)
+- State Organ and Tissue Transplant Organisations (SOTTO)
+- Indian Council of Medical Research (ICMR)
+- Authorised transplant hospitals
+- Nephrologists and transplant surgeons
+- Transplant coordinators
+- Medical research institutions
+- Biomedical ethics and data protection specialists
+
+These organisations and professionals are identified as potential research stakeholders only.
+
+Match India does not claim any existing partnership, endorsement, data-sharing agreement or institutional affiliation.
+
+## Data Availability
+
+The website distinguishes between:
+
+- Official Indian healthcare and transplantation statistics
+- Published medical research
+- Original synthetic simulation datasets
+- Proposed Indian synthetic research scenarios
+- Future authorised clinical datasets
+
+Official aggregate statistics must not be treated as individual donor or recipient records.
+
+Unavailable clinical information must be identified explicitly rather than fabricated.
+
+## References
+
+1. [NOTTO - National Organ and Tissue Transplant Organisation](https://notto.mohfw.gov.in/)
+
+2. [Ministry of Health and Family Welfare](https://mohfw.gov.in/)
+
+3. [Indian Council of Medical Research](https://www.icmr.gov.in/)
+
+4. [Original BioHack OSU 2026 project](https://github.com/KULDUDECS50/biohack-osu-2026)
+
+5. [Indian healthcare statistics and research references](/docs/problem)
+
+6. [Proposed Indian system architecture](/docs/how-it-works/architecture)
+
+7. [Ethics and Safety](/docs/ethics)
+
+---
+
+**Research disclaimer:** All future enhancements are proposed research objectives unless explicitly identified as implemented. Match India is not approved for clinical use and does not claim clinical effectiveness or government endorsement.

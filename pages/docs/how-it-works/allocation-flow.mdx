@@ -1,54 +1,130 @@
+
 import { Steps, Callout } from 'nextra/components'
 
 # Allocation Flow
 
 ## Step-by-step process
 
+<Callout type="info">
+This workflow describes an educational Indian adaptation based on published NOTTO guidelines and transplantation practices. Actual allocation must follow the applicable state-level policies, legal requirements and decisions of authorised transplant professionals. Match India is not an approved clinical allocation system.
+</Callout>
+
 <Steps>
 
 ### Donor kidney enters system
 
-OPO uploads donor clinical data: age, medical history, lab values, KDPI, projected cold ischemic time. The system validates completeness and flags missing fields.
+An authorised transplant or retrieval hospital identifies a potential deceased donor and coordinates with the appropriate organ allocation authority.
+
+Relevant information includes:
+
+- Donor age and medical history
+- ABO blood group
+- Renal function and laboratory findings
+- Immunological information
+- Organ preservation conditions
+- Estimated cold ischemic time
+
+The proposed research system validates data completeness and flags missing information.
+
+Legal authorisation, consent and clinical donor assessment remain the responsibility of authorised professionals.
 
 ### Viability score is generated
 
-The ML model scores the kidney on a 0-100 continuous scale and outputs predicted graft success rates for different recipient risk categories.
+The experimental Match model evaluates organ characteristics using a continuous quality score from 0 to 100.
 
-**Time: under 30 seconds.**
+Potential research inputs include donor characteristics, renal function, preservation conditions and donor-recipient compatibility.
+
+This score is an experimental research output, not a recognised Indian allocation score or a clinically validated prediction.
+
+KDPI remains part of the original simulation but is not assumed to be a mandatory Indian allocation criterion.
 
 ### Candidate pool is filtered
 
-All active waitlist recipients are filtered for:
-- ABO blood type compatibility
-- Acceptable HLA mismatch levels
-- Geographic proximity (ischemic time limits)
-- Center-specific acceptance criteria
+Potential recipients are considered according to the applicable allocation policy and clinical requirements:
 
-Typical result: 50-200 compatible candidates for a kidney.
+- Registration and active waiting-list status
+- Confirmed transplant eligibility
+- ABO compatibility and blood-group preferences
+- HLA assessment and appropriate crossmatching
+- Applicable geographic allocation requirements
+- Clinical readiness and organ suitability
 
-### Dynamic ranking is produced
+The published NOTTO guidelines describe preferential allocation by blood group as follows:
 
-Recipients are reordered within priority tiers based on utility scores. Existing OPTN priority rules (urgency, waiting time, pediatric status) are preserved as hard constraints.
+| Donor blood group | Recipient preference order |
+|-------------------|----------------------------|
+| O | O, followed by A, B and AB |
+| A | A, followed by AB |
+| B | B, followed by AB |
+| AB | AB |
 
-**Time: under 20 seconds.**
+This table describes the published guideline's allocation preferences, not a complete clinical compatibility assessment.
+
+The applicable state policy and transplant-team assessment must always be checked.
+
+### Policy-based ranking is produced
+
+The authorised allocation framework determines the eligible candidate order.
+
+Relevant provisions described in published NOTTO guidelines include:
+
+- Approved urgent-list provisions
+- Multi-organ transplantation priority
+- Paediatric donor allocation preferences
+- Applicable allocation scoring
+- Waiting-list seniority
+- Hospital-specific allocation provisions
+- Geographic allocation requirements
+
+The published framework describes local, state, regional and national allocation pathways.
+
+ROTTO, SOTTO and NOTTO participate in coordination according to their respective responsibilities.
+
+Match India's proposed optimization layer may explore potential outcomes without overriding the authorised allocation order.
+
+No universal Indian scoring system is assumed.
 
 ### Notifications go out
 
-Instead of sequential one-at-a-time offers:
+Organ availability and relevant clinical information are communicated through the authorised transplant coordination network.
 
-- **Tier 1:** Top 3-5 recipients notified simultaneously
-- **Tier 2:** Next 5-8 notified if Tier 1 declines
-- **Tier 3:** Remaining candidates for fallback
+The experimental Match approach explores whether improved information sharing and earlier compatibility assessment could reduce avoidable delays.
 
-This parallel approach cuts hours off the process.
+Any proposed parallel notification mechanism must preserve the legally applicable recipient priority order.
 
-### Center evaluates and responds
+Notification speed alone must not determine who receives an organ.
 
-Coordinators see: donor summary, viability score, predicted outcomes for their patient, and a risk-benefit comparison (accept now vs. wait). They can accept, provisionally accept, or decline with reason.
+### Centre evaluates and responds
+
+Authorised transplant professionals evaluate:
+
+- Donor clinical information
+- Recipient clinical readiness
+- Blood-group compatibility
+- Immunological assessment and crossmatch results
+- Organ preservation and transport requirements
+- Individual risks and potential benefits
+
+Any experimental quality or utility score is supplementary research information.
+
+Acceptance or refusal remains a clinical and policy-governed decision.
 
 ### Organ is allocated
 
-First acceptance wins. All other notifications cancel. Transport and surgery are coordinated. Full audit trail is logged.
+The authorised allocation authority determines the final recipient according to applicable rules and clinical approval.
+
+Transport, preservation and transplantation are coordinated by the appropriate teams.
+
+A proposed research audit trail records:
+
+- Applicable policy version
+- Candidate eligibility
+- Allocation priority
+- Experimental research scores
+- Clinical acceptance or refusal
+- Allocation rationale
+
+The experimental model cannot independently authorise transplantation.
 
 </Steps>
 
@@ -56,12 +132,43 @@ First acceptance wins. All other notifications cancel. Transport and surgery are
 
 | Aspect | Traditional | ML-Optimized |
 |--------|------------|-------------|
-| Offer style | Sequential (one at a time) | Parallel tiers |
-| Ranking basis | Fixed match list | Dynamic utility scores |
-| Marginal organs | Offered to top candidates who decline | Routed to appropriate recipients |
-| Typical time | 90-150 minutes | 30-60 minutes |
-| Discard outcome | High for marginal organs | Significantly reduced |
+| Offer style | Authorised policy-governed offers | Proposed coordinated information sharing |
+| Ranking basis | Applicable allocation priorities and scoring | Experimental analysis constrained by policy |
+| Marginal organs | Clinical suitability assessment | Research-based organ-recipient evaluation |
+| Typical time | No verified national benchmark | Potential reduction requires validation |
+| Discard outcome | No verified national discard benchmark | Potential improvement requires validation |
 
 <Callout type="info">
-In our simulation, the ML-optimized approach reduced median allocation time by approximately 40% compared to traditional sequential offers.
+The original project's simulation reports approximately 40% lower median allocation time. This is an original experimental result, not a verified outcome from Indian transplant centres. The Indian adaptation has not established a clinically validated reduction in allocation time.
 </Callout>
+
+## Regional policy differences
+
+India's transplantation ecosystem includes state-specific allocation procedures.
+
+For example, Puducherry issued revised deceased donor kidney allocation criteria in May 2025, modifying the dialysis-duration scoring provision.
+
+This illustrates why allocation policy should be jurisdiction-specific and version-controlled rather than implemented as a single nationwide scoring formula.
+
+The proposed research architecture should support:
+
+- State-specific policy configuration
+- Policy version and effective date
+- Explicit eligibility requirements
+- Applicable priority rules
+- Transparent allocation explanations
+- Human review and oversight
+
+## Official references
+
+1. [NOTTO - Published Kidney Allocation Guidelines](https://notto.mohfw.gov.in/WriteReadData/Portal/News/807_1_807_1_UpdatedKidneyAllocationPolicyPublish__1__edited.pdf). Reference allocation principles and scoring provisions. Applicability and subsequent revisions must be verified.
+
+2. [NOTTO - Transplant Manual](https://notto.mohfw.gov.in/WriteReadData/Portal/News/848_1_NOTTO_TRANSPLANT_MANUAL-final_version.pdf). Transplant coordination, allocation practices and clinical evaluation.
+
+3. [NOTTO - Best Practices Booklet](https://www.notto.mohfw.gov.in/WriteReadData/Portal/News/915_1_Best_Practices_Booklet.pdf). Includes Puducherry's allocation policy modification under Government Order No. 16, dated 13 May 2025.
+
+4. [NOTTO - Official website](https://notto.mohfw.gov.in/). Current government transplantation information and regulatory resources.
+
+---
+
+**Research disclaimer:** This page documents the proposed Indian research architecture. It does not imply that the original Python simulator or preserved Live Demo currently implements Indian allocation policies.

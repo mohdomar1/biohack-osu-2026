@@ -1,0 +1,321 @@
+
+.dashboard {
+  --panel: #f8fafc;
+  --border: #e2e8f0;
+  --muted: #64748b;
+  --track: #e2e8f0;
+  --accent: #2563eb;
+
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  min-width: 0;
+}
+
+:global(.dark) .dashboard {
+  --panel: #171b24;
+  --border: #303744;
+  --muted: #a3adbd;
+  --track: #303744;
+  --accent: #93c5fd;
+}
+
+.header {
+  margin-bottom: 1rem;
+}
+
+.header h2 {
+  margin: 0.6rem 0;
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.header p,
+.context {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.notice {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: var(--panel, #f8fafc);
+  border: 1px solid var(--border, #e2e8f0);
+  border-left: 4px solid var(--accent, #2563eb);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 1.25rem 0;
+}
+
+.card {
+  min-width: 0;
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.card span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.card strong {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: clamp(1.25rem, 3vw, 1.85rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.controls label,
+.groupControl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.dashboard select {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: inherit;
+  font-size: 0.85rem;
+}
+
+.dashboard select:focus-visible,
+.details summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.dashboard h3 {
+  margin: 1.8rem 0 1rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+.dashboard h4 {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 0.8rem 0;
+}
+
+.table {
+  display: table !important;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--border);
+  padding: 0.65rem;
+  vertical-align: middle;
+  text-align: right;
+}
+
+.table th:first-child {
+  text-align: left;
+}
+
+.table thead th {
+  background: var(--panel);
+  font-weight: 650;
+}
+
+.table tbody th {
+  font-weight: 500;
+}
+
+.chartGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.chart,
+.groupSection {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+  min-width: 0;
+}
+
+.groupSection {
+  margin: 1rem 0;
+}
+
+.barRow {
+  margin: 0.8rem 0;
+}
+
+.barLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.4rem;
+  font-size: 0.8rem;
+}
+
+.barLabel strong {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.track {
+  height: 10px;
+  width: 100%;
+  background: var(--track);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 250ms ease;
+}
+
+.waiting {
+  background: #2563eb;
+}
+
+.dialysis {
+  background: #d97706;
+}
+
+.identical {
+  background: #16a34a;
+}
+
+.groupControl {
+  max-width: 320px;
+}
+
+.details {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.details ul {
+  padding-left: 1.25rem;
+  margin: 0.8rem 0;
+  list-style: disc;
+}
+
+.details li {
+  margin: 0.45rem 0;
+  line-height: 1.6;
+}
+
+.provenance {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.provenance dt {
+  font-weight: 600;
+}
+
+.provenance dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.provenance code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .dashboard {
+    padding: 0.8rem;
+  }
+
+  .controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card,
+  .chart,
+  .groupSection {
+    padding: 0.8rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.5rem;
+  }
+
+  .provenance {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .provenance dd {
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar {
+    transition: none;
+  }
+}
